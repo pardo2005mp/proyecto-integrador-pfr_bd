@@ -36,6 +36,7 @@ En el **Avance 1** se aplican reglas de limpieza y validación, escritas como fu
 ```text
 proyecto-integrador-pfr_bd/
 ├── data/
+│   ├── pi_movies_complete.csv # Dataset completo (Git LFS)
 │   └── muestra.csv            # Encabezado + las 19 filas reales de la colección de prueba
 ├── documentacion/
 │   └── avance1.md             # Documentación del Avance 1 (PFR-01 y PFR-02)
@@ -48,7 +49,6 @@ proyecto-integrador-pfr_bd/
 │   ├── views/                 # ConsolaView: muestra los resultados en consola
 │   ├── pruebas/               # DatosPrueba (colección) y PruebasReglas (pruebas)
 │   └── Main.scala             # Punto de entrada
-├── pi_movies_complete.csv     # Dataset completo (Git LFS)
 ├── .gitattributes             # Configuración de Git LFS
 ├── build.sbt
 └── README.md
@@ -78,7 +78,7 @@ sbt "runMain pruebas.PruebasReglas"    # pruebas de cada regla (entrada válida 
 
 En IntelliJ: **File → Open →** seleccionar `build.sbt` **→ Open as Project** (proyecto sbt).
 
-El dataset completo (~472 MB) está en el repositorio mediante **Git LFS**. Para descargarlo después de clonar:
+El dataset completo (~472 MB) está en `data/pi_movies_complete.csv` mediante **Git LFS**. Para descargarlo después de clonar:
 
 ```bash
 git lfs install

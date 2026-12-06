@@ -2,7 +2,7 @@
 
 Proyecto integrador · Prácticum 1.1 · Programación Funcional y Reactiva
 
-Dataset: `pi_movies_complete.csv` (separador `;`, 28 columnas, 3 497 registros lógicos; pesa unos 472 MB porque la columna `ratings` llega a 4 MB por fila).
+Dataset: [`data/pi_movies_complete.csv`](../data/pi_movies_complete.csv) (separador `;`, 28 columnas, 3 497 registros lógicos; pesa unos 472 MB porque la columna `ratings` llega a 4 MB por fila).
 Muestra usada: [`data/muestra.csv`](../data/muestra.csv) (encabezado + las 19 filas de la colección de prueba, copiadas sin modificar).
 
 Entorno de ejecución verificado: Scala 3.3.7, sbt 1.11.7, Circe Parser 0.14.6, JDK Temurin 21.0.13.
