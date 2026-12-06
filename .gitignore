@@ -1,0 +1,21 @@
+# El dataset completo pi_movies_complete.csv se versiona con Git LFS (ver .gitattributes).
+# data/raw/ queda para copias locales adicionales que no deben subirse.
+data/raw/
+
+# Compilación de sbt
+target/
+project/target/
+project/project/
+project/metals.sbt
+
+# IDE y herramientas locales
+.idea/
+.metals/
+.bloop/
+.bsp/
+.scala-build/
+.vscode/
+
+# Variables de entorno y credenciales
+.env
+.env.*
