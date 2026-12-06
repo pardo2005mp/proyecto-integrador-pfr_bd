@@ -28,7 +28,7 @@ En el **Avance 1** se aplican reglas de limpieza y validación, escritas como fu
 | Integrante | Usuario de GitHub | Rol |
 |---|---|---|
 | Mateo Pardo | [pardo2005mp](https://github.com/pardo2005mp) | Coordinación, repositorio y dataset (Git LFS) |
-| Josué Ortega | [Josue986](https://github.com/Josue986) | Reglas de limpieza y validación |
+| Josué Ortega Ludeña | [Josue986](https://github.com/Josue986) | Reglas de limpieza y validación |
 | Francisco Torres | [franciscoTG](https://github.com/franciscoTG) | Pruebas y documentación |
 
 ## 3. Estructura del repositorio
