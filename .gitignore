@@ -1,5 +1,6 @@
-# El dataset completo pi_movies_complete.csv se versiona con Git LFS (ver .gitattributes).
-# data/raw/ queda para copias locales adicionales que no deben subirse.
+# El dataset completo (~472 MB) no se sube al repositorio: cada integrante lo guarda en data/.
+# Solo se versiona data/muestra.csv. data/raw/ queda para otras copias locales.
+data/pi_movies_complete.csv
 data/raw/
 
 # Compilación de sbt

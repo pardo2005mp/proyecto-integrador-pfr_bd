@@ -27,7 +27,7 @@ En el **Avance 1** se aplican reglas de limpieza y validación, escritas como fu
 
 | Integrante | Usuario de GitHub | Rol |
 |---|---|---|
-| Mateo Pardo | [pardo2005mp](https://github.com/pardo2005mp) | Coordinación, repositorio y dataset (Git LFS) |
+| Mateo Pardo | [pardo2005mp](https://github.com/pardo2005mp) | Coordinación, repositorio y dataset |
 | Josué Ortega Ludeña | [Josue986](https://github.com/Josue986) | Reglas de limpieza y validación |
 | Francisco Torres | [franciscoTG](https://github.com/franciscoTG) | Pruebas y documentación |
 
@@ -36,7 +36,6 @@ En el **Avance 1** se aplican reglas de limpieza y validación, escritas como fu
 ```text
 proyecto-integrador-pfr_bd/
 ├── data/
-│   ├── pi_movies_complete.csv # Dataset completo (Git LFS)
 │   └── muestra.csv            # Encabezado + las 19 filas reales de la colección de prueba
 ├── documentacion/
 │   └── avance1.md             # Documentación del Avance 1 (PFR-01 y PFR-02)
@@ -49,7 +48,7 @@ proyecto-integrador-pfr_bd/
 │   ├── views/                 # ConsolaView: muestra los resultados en consola
 │   ├── pruebas/               # DatosPrueba (colección) y PruebasReglas (pruebas)
 │   └── Main.scala             # Punto de entrada
-├── .gitattributes             # Configuración de Git LFS
+├── .gitignore                 # Excluye el dataset completo y los archivos de compilación
 ├── build.sbt
 └── README.md
 ```
@@ -78,12 +77,7 @@ sbt "runMain pruebas.PruebasReglas"    # pruebas de cada regla (entrada válida 
 
 En IntelliJ: **File → Open →** seleccionar `build.sbt` **→ Open as Project** (proyecto sbt).
 
-El dataset completo (~472 MB) está en `data/pi_movies_complete.csv` mediante **Git LFS**. Para descargarlo después de clonar:
-
-```bash
-git lfs install
-git lfs pull
-```
+El dataset completo `pi_movies_complete.csv` (~472 MB) **no se sube al repositorio**: está excluido en `.gitignore`. Quien necesite trabajar con él lo copia en `data/pi_movies_complete.csv`. En el repositorio solo está `data/muestra.csv`.
 
 > El Avance 1 no lee el CSV completo: trabaja con la colección de `DatosPrueba.scala`, copiada de `data/muestra.csv`. La lectura del dataset completo corresponde al Avance 2 (PFR-03).
 
@@ -98,5 +92,5 @@ git lfs pull
 | Herramienta | Tarea | Qué revisó o corrigió el equipo                                                                                                                                                                                                                                                                                                                                                |
 |---|---|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ChatGPT | Interpretación de la rúbrica, propuesta inicial de arquitectura MVC de consola y apoyo en la redacción. | Contrastó la propuesta con la rúbrica y la guía del avance y eligió la arquitectura MVC de consola.                                                                                                                                                                                                                                                                            |
-| Claude Code | Exploración del dataset con scripts auxiliares, el controlador, la vista y las pruebas; borrador de `avance1.md` | Fijó las condiciones del trabajo (no adelantar entregables, no agregar capas ni dependencias, no modificar el dataset ni Git LFS); pidió que la estructura se pueda reutilizar para cargar los datos depurados en la base de datos de los siguientes avances; realizó comentarios; revisó los errores en IntelliJ; ajustó la tabla de integrantes; hizo los commits y el push. |
+| Claude Code | Exploración del dataset con scripts auxiliares, el controlador, la vista y las pruebas; borrador de `avance1.md`; retiro del dataset completo del repositorio y enlaces permanentes al código | Fijó las condiciones del trabajo (no adelantar entregables, no agregar capas ni dependencias, no modificar el contenido del dataset); pidió que la estructura se pueda reutilizar para cargar los datos depurados en la base de datos de los siguientes avances; realizó comentarios; revisó los errores en IntelliJ; ajustó la tabla de integrantes; hizo los commits y el push. |
 

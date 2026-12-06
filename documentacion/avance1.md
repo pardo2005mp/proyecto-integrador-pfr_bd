@@ -2,7 +2,7 @@
 
 Proyecto integrador · Prácticum 1.1 · Programación Funcional y Reactiva
 
-Dataset: [`data/pi_movies_complete.csv`](../data/pi_movies_complete.csv) (separador `;`, 28 columnas, 3 497 registros lógicos; pesa unos 472 MB porque la columna `ratings` llega a 4 MB por fila).
+Dataset: `pi_movies_complete.csv`, que no se sube al repositorio (separador `;`, 28 columnas, 3 497 registros lógicos; pesa unos 472 MB porque la columna `ratings` llega a 4 MB por fila).
 Muestra usada: [`data/muestra.csv`](../data/muestra.csv) (encabezado + las 19 filas de la colección de prueba, copiadas sin modificar).
 
 Entorno de ejecución verificado: Scala 3.3.7, sbt 1.11.7, Circe Parser 0.14.6, JDK Temurin 21.0.13.
@@ -47,7 +47,7 @@ Criterio de conteo usado en todo el avance: un registro es **válido** para una 
 |---|---|---|---|---|
 | `id` | Quitar el relleno; debe ser entero positivo | Relleno de espacios, texto no numérico, vacío | **Either**: el id es la clave primaria; hay varios motivos de rechazo y conviene saber cuál fue | Descartar el registro si es inválido |
 
-Código: [Validaciones.scala#L23-L31](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/utils/Validaciones.scala#L23-L31)
+Código: [Validaciones.scala#L23-L31](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/utils/Validaciones.scala#L23-L31)
 
 ```scala
 // El id viene con espacios hasta completar 100 caracteres.
@@ -69,7 +69,7 @@ Cómo funciona: `recortar` quita el relleno; `toIntOption` da `None` si no es n�
 |---|---|---|---|---|
 | `title` | Quitar el relleno; no puede ser nulo ni vacío | Relleno de 72 caracteres, texto nulo | **Try**: `trim` sobre un texto nulo lanza `NullPointerException`; `Try` la captura como `Failure` (también se usa `Failure` para el título vacío) | Corregir (trim); si falla, descartar |
 
-Código: [Validaciones.scala#L33-L38](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/utils/Validaciones.scala#L33-L38)
+Código: [Validaciones.scala#L33-L38](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/utils/Validaciones.scala#L33-L38)
 
 ```scala
 // Try porque hacer trim sobre null lanza una excepción
@@ -88,7 +88,7 @@ Cómo funciona: `requireNonNull` lanza la excepción con el mensaje "título nul
 |---|---|---|---|---|
 | `budget` | Solo un entero mayor que 0 es un monto | 0 como dato faltante, texto no numérico | **Option**: el único caso es "no hay monto"; `None` expresa la ausencia sin inventar un valor | NULL |
 
-Código: [Validaciones.scala#L40-L48](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/utils/Validaciones.scala#L40-L48)
+Código: [Validaciones.scala#L40-L48](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/utils/Validaciones.scala#L40-L48)
 
 ```scala
 // En budget y revenue el 0 es dato faltante, no un monto real -> None (NULL)
@@ -110,7 +110,7 @@ Cómo funciona: `toLongOption` da `None` si el texto no es número y `filter(_ >
 |---|---|---|---|---|
 | `revenue` | Solo un entero mayor que 0 es un monto | 0 como dato faltante | **Option**: igual que `budget`; comparten la función privada `limpiarMontoPositivo` para no duplicar lógica | NULL |
 
-Código: [Validaciones.scala#L40-L48](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/utils/Validaciones.scala#L40-L48)
+Código: [Validaciones.scala#L40-L48](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/utils/Validaciones.scala#L40-L48)
 
 Usa el mismo código de la regla 3: `limpiarRevenue` llama a `limpiarMontoPositivo`, igual que `limpiarBudget`.
 
@@ -120,7 +120,7 @@ Usa el mismo código de la regla 3: `limpiarRevenue` llama a `limpiarMontoPositi
 |---|---|---|---|---|
 | `release_date` | Fecha ISO `aaaa-mm-dd` existente | Vacía, formato incorrecto | **Either**: distingue "fecha vacía" de "fecha inválida" y conserva el texto original en el mensaje | NULL |
 
-Código: [Validaciones.scala#L50-L54](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/utils/Validaciones.scala#L50-L54)
+Código: [Validaciones.scala#L50-L54](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/utils/Validaciones.scala#L50-L54)
 
 ```scala
 // Either para diferenciar fecha vacía de formato incorrecto
@@ -138,7 +138,7 @@ Cómo funciona: `LocalDate.parse` lanza una excepción si la fecha no está en f
 |---|---|---|---|---|
 | `runtime` | Entero mayor que 0 (sin máximo: hay miniseries reales de 877 min, id 150004) | 0 o celda vacía | **Option**: ambos casos significan lo mismo, "duración desconocida" | NULL |
 
-Código: [Validaciones.scala#L56-L59](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/utils/Validaciones.scala#L56-L59)
+Código: [Validaciones.scala#L56-L59](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/utils/Validaciones.scala#L56-L59)
 
 ```scala
 // runtime en 0 o vacío = no se sabe la duración.
@@ -155,7 +155,7 @@ Cómo funciona: `toIntOption` da `None` en la celda vacía y `filter(_ > 0)` en 
 |---|---|---|---|---|
 | `vote_average` (con `vote_count`) | Debe haber votos y la nota debe estar en [0, 10]; se conservan los decimales (`Double`) | 0 sin votos, no numérico, fuera de rango | **Either**: hay tres motivos distintos de rechazo | NULL |
 
-Código: [Validaciones.scala#L61-L76](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/utils/Validaciones.scala#L61-L76)
+Código: [Validaciones.scala#L61-L76](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/utils/Validaciones.scala#L61-L76)
 
 ```scala
 // Un 0 con 0 votos no es una nota real. Se devuelve Double para no perder decimales.
@@ -184,7 +184,7 @@ Cómo funciona: primero se convierte la nota, después con `flatMap` se revisan 
 |---|---|---|---|---|
 | `status` | Debe ser un estado de TMDB; si es el inicio de **un único** estado conocido se completa | Valor cortado, vacío, desconocido o ambiguo | **Either**: distingue vacío, desconocido y ambiguo; `Right` devuelve el valor corregido | Corregir (`Post Pro` → `Post Production`); vacío → NULL |
 
-Código: [Validaciones.scala#L78-L87](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/utils/Validaciones.scala#L78-L87)
+Código: [Validaciones.scala#L78-L87](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/utils/Validaciones.scala#L78-L87)
 
 ```scala
 // status viene cortado a 8 letras ("Post Pro", "In Produ").
@@ -207,7 +207,7 @@ Cómo funciona: `filter` busca los estados que empiezan con el texto y el `match
 |---|---|---|---|---|
 | `imdb_id` | `tt` seguido de 7 u 8 dígitos | Vacío o con otro formato | **Option**: la película sigue identificada por su `id` de TMDB; solo interesa si el código existe | NULL |
 
-Código: [Validaciones.scala#L89-L91](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/utils/Validaciones.scala#L89-L91)
+Código: [Validaciones.scala#L89-L91](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/utils/Validaciones.scala#L89-L91)
 
 ```scala
 // imdb_id vacío -> None; la película igual se identifica con su id de TMDB
@@ -223,7 +223,7 @@ Cómo funciona: `filter` con `patronImdbId.matches` deja el código solo si cump
 |---|---|---|---|---|
 | `genres` | Debe ser un arreglo de objetos con `id` entero y `name`; `[]` es válido | Literal de Python, lista cortada | **Either**: conserva el motivo (JSON cortado o estructura incorrecta) y diferencia `[]` (`Right(Nil)`) de un error | Película sin géneros asociados; no se descarta la película |
 
-Código: [LimpiezaJson.scala#L52-L54](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/utils/LimpiezaJson.scala#L52-L54) y [decodificarLista#L68-L74](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/utils/LimpiezaJson.scala#L68-L74)
+Código: [LimpiezaJson.scala#L52-L54](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/utils/LimpiezaJson.scala#L52-L54) y [decodificarLista#L68-L74](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/utils/LimpiezaJson.scala#L68-L74)
 
 ```scala
 // "[]" es válido; una lista cortada (ej. id 100089) da Left
@@ -249,7 +249,7 @@ Cómo funciona: `decodificarLista` es genérica (`[A: Decoder]`) y la usan géne
 |---|---|---|---|---|
 | `spoken_languages` | Arreglo de objetos con `iso_639_1` y `name` | Literal de Python, lista cortada, escapes `\x` | **Either**: mismo criterio que `genres` | Película sin idiomas asociados |
 
-Código: [LimpiezaJson.scala#L56-L57](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/utils/LimpiezaJson.scala#L56-L57)
+Código: [LimpiezaJson.scala#L56-L57](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/utils/LimpiezaJson.scala#L56-L57)
 
 ```scala
 def validarIdiomas(texto: String): Either[String, List[Idioma]] =
@@ -264,7 +264,7 @@ Cómo funciona: igual que `validarGeneros`, pero con el decodificador de `Idioma
 |---|---|---|---|---|
 | `belongs_to_collection` | Vacía = sin saga (válido); si hay texto, objeto con `id` y `name` | Objeto cortado | **Either[String, Option[Coleccion]]**: `Option` dentro de `Either` separa "no pertenece a una saga" (`Right(None)`) de "dato dañado" (`Left`) | Cortada → NULL |
 
-Código: [LimpiezaJson.scala#L59-L66](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/utils/LimpiezaJson.scala#L59-L66)
+Código: [LimpiezaJson.scala#L59-L66](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/utils/LimpiezaJson.scala#L59-L66)
 
 ```scala
 // Vacío = la película no tiene saga -> Right(None). Cortado -> Left.
@@ -285,7 +285,7 @@ Cómo funciona: si la celda está vacía devuelve `Right(None)` sin leer JSON. S
 |---|---|---|---|---|
 | `id` (contexto de la colección) | El id no debe haber aparecido antes en la colección | Fila repetida | **Either**: indica qué id está repetido. El contexto (ids ya vistos) se pasa como `Set` inmutable y `marcarDuplicados` lo acumula con `foldLeft` | Conservar la primera aparición; descartar las siguientes |
 
-Código: [Validaciones.scala#L93-L106](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/utils/Validaciones.scala#L93-L106)
+Código: [Validaciones.scala#L93-L106](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/utils/Validaciones.scala#L93-L106)
 
 ```scala
 // Si el id ya apareció antes, está repetido (se queda la primera aparición)
@@ -310,7 +310,7 @@ Cómo funciona: `validarDuplicado` solo revisa si el id ya está en el `Set`. `m
 
 Base de las tres reglas JSON. Reconoce cada token (cadena con comillas simples, cadena con comillas dobles, `None`, `True`, `False`) y solo convierte ese token; por eso `"O'Reilly"` y `"'Hatchet' Harry Lonsdale"` se conservan. Además transforma `\'` → `'`, `"` → `\"` y `\xHH` → `\u00HH`. Antes de implementarla se comprobó con un script en Python que, sobre todas las columnas JSON del archivo, produce el mismo resultado que el intérprete de literales de Python.
 
-Código: [LimpiezaJson.scala#L24-L50](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/utils/LimpiezaJson.scala#L24-L50)
+Código: [LimpiezaJson.scala#L24-L50](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/utils/LimpiezaJson.scala#L24-L50)
 
 ```scala
 // Se cambia token por token y no todas las comillas de golpe,
@@ -348,7 +348,7 @@ Cómo funciona: `replaceAllIn` recorre el texto con `patronToken` y cambia cada 
 
 ## 3. Pruebas de las reglas
 
-Comando: `sbt "runMain pruebas.PruebasReglas"` · Código: [PruebasReglas.scala](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/pruebas/PruebasReglas.scala)
+Comando: `sbt "runMain pruebas.PruebasReglas"` · Código: [PruebasReglas.scala](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/pruebas/PruebasReglas.scala)
 
 Las entradas marcadas con un id salen de la colección de prueba (valores reales copiados del CSV); las marcadas como *construida* cubren casos que no aparecen en el dataset (por ejemplo, un título nulo). `"x" + N espacios` indica el relleno real de la celda. Cada caso se verifica con `assert`.
 
@@ -409,7 +409,7 @@ Resultado final de la ejecución:
 
 ## 4. Colección de prueba
 
-Código: [DatosPrueba.scala](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/pruebas/DatosPrueba.scala) · Datos: [`data/muestra.csv`](../data/muestra.csv)
+Código: [DatosPrueba.scala](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/pruebas/DatosPrueba.scala) · Datos: [`data/muestra.csv`](../data/muestra.csv)
 
 La colección tiene **19 registros reales**. `data/muestra.csv` contiene el encabezado y esas 19 líneas físicas copiadas byte a byte del dataset (las 28 columnas). `DatosPrueba.scala` copia, sin modificar y con su relleno de espacios, las 13 columnas que usan las reglas. Se mantienen ambas copias porque la guía pide la muestra en `data/` y la colección en el código, y este avance todavía no lee archivos (la lectura del CSV corresponde a PFR-03); se comprobó con un script aparte que los 13 campos de cada registro de `DatosPrueba.scala` coinciden con `data/muestra.csv`. Se eligieron 14 filas de las primeras 200 y 5 posteriores para cubrir problemas que no aparecen al inicio del archivo (fecha e `imdb_id` vacíos, `status` cortado, `runtime` vacío) y un segundo registro completo con saga.
 
@@ -443,25 +443,25 @@ Ninguna parte del programa usa `for`, `while` ni `var`. Las reglas se tratan com
 
 | Función de orden superior | Dónde | Función que recibe | Para qué sirve |
 |---|---|---|---|
-| `ReglaValidacion.conEither` / `conOption` / `conTry` | [ReglaValidacion.scala#L14-L45](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/models/ReglaValidacion.scala#L14-L45) | Anónima: `pelicula => Validaciones.validarId(pelicula.id)` | Recibir una regla como función y adaptarla a un resultado común `Either[String, String]` |
+| `ReglaValidacion.conEither` / `conOption` / `conTry` | [ReglaValidacion.scala#L14-L45](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/models/ReglaValidacion.scala#L14-L45) | Anónima: `pelicula => Validaciones.validarId(pelicula.id)` | Recibir una regla como función y adaptarla a un resultado común `Either[String, String]` |
 | `map` | `porRegistro` en ReglaValidacion.scala | La regla recibida (`regla`) | Aplicar una regla a cada película de la colección |
-| `map` | [PeliculaController.scala#L42-L55](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/controllers/PeliculaController.scala#L42-L55) | Anónima: `regla => regla.evaluar(coleccion)` | Aplicar todas las reglas del catálogo a la colección |
+| `map` | [PeliculaController.scala#L42-L55](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/controllers/PeliculaController.scala#L42-L55) | Anónima: `regla => regla.evaluar(coleccion)` | Aplicar todas las reglas del catálogo a la colección |
 | `zip` + `map` | PeliculaController.scala#L48-L53 | Anónima con dos parámetros: `(regla, resultados) => contarRegla(regla, resultados)` | Combinar cada regla con sus resultados y contarlos |
 | `transpose` | PeliculaController.scala#L53 | — | Pasar de "resultados por regla" a "resultados por película" |
-| `foldLeft` | [PeliculaController.scala#L57-L63](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/controllers/PeliculaController.scala#L57-L63) | Anónima con `case` sobre `Right`/`Left` | Contar válidos e inválidos de una regla en una sola pasada |
-| `foldLeft` | [Validaciones.scala#L98-L106](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/utils/Validaciones.scala#L98-L106) | Anónima que llama a la nombrada `validarDuplicado` | Recorrer los ids acumulando el `Set` de ids vistos |
-| `flatMap` | [PeliculaController.scala#L65-L71](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/controllers/PeliculaController.scala#L65-L71) | Anónima: `(regla, resultado) => resultado.left.toOption.map(...)` | Reunir solo los motivos de las reglas incumplidas (descarta los `Right`) |
+| `foldLeft` | [PeliculaController.scala#L57-L63](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/controllers/PeliculaController.scala#L57-L63) | Anónima con `case` sobre `Right`/`Left` | Contar válidos e inválidos de una regla en una sola pasada |
+| `foldLeft` | [Validaciones.scala#L98-L106](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/utils/Validaciones.scala#L98-L106) | Anónima que llama a la nombrada `validarDuplicado` | Recorrer los ids acumulando el `Set` de ids vistos |
+| `flatMap` | [PeliculaController.scala#L65-L71](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/controllers/PeliculaController.scala#L65-L71) | Anónima: `(regla, resultado) => resultado.left.toOption.map(...)` | Reunir solo los motivos de las reglas incumplidas (descarta los `Right`) |
 | `filter` | `normalizarEstado` (Validaciones.scala#L84) | Anónima: `estado => estado.startsWith(limpio)` | Buscar los estados conocidos que empiezan con el valor cortado |
 | `filter` | `validarImdbId` (Validaciones.scala#L91) | Nombrada: `patronImdbId.matches` | Aceptar solo códigos con el formato `tt` + dígitos |
-| `filter` / `flatMap` | [ConsolaView.scala#L13-L30](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/views/ConsolaView.scala#L13-L30) | Anónima `_.fallos.nonEmpty`; nombradas `formatearRegla`, `formatearDetalle` | Elegir los registros con problemas y convertir resultados en líneas de texto |
-| `count` | [ResultadoValidacion.scala#L22](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/models/ResultadoValidacion.scala#L22) | Anónima: `_.fallos.isEmpty` | Contar los registros que cumplen todas las reglas |
+| `filter` / `flatMap` | [ConsolaView.scala#L13-L30](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/views/ConsolaView.scala#L13-L30) | Anónima `_.fallos.nonEmpty`; nombradas `formatearRegla`, `formatearDetalle` | Elegir los registros con problemas y convertir resultados en líneas de texto |
+| `count` | [ResultadoValidacion.scala#L22](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/models/ResultadoValidacion.scala#L22) | Anónima: `_.fallos.isEmpty` | Contar los registros que cumplen todas las reglas |
 | `flatMap`, `filterOrElse`, `toRight`, `filter` sobre `Option`/`Either` | Reglas de Validaciones.scala y LimpiezaJson.scala | Anónimas (por ejemplo, `_ > 0`) | Encadenar pasos de validación sin `if` anidados ni excepciones |
 
-Funciones nombradas que se pasan como valor: `formatearRegla`, `formatearDetalle`, `patronImdbId.matches`, `mostrar` (en `casos.foreach(mostrar)`), y las reglas de `Validaciones`/`LimpiezaJson`, que se envuelven en funciones anónimas dentro del catálogo [PeliculaController.scala#L8-L40](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/controllers/PeliculaController.scala#L8-L40).
+Funciones nombradas que se pasan como valor: `formatearRegla`, `formatearDetalle`, `patronImdbId.matches`, `mostrar` (en `casos.foreach(mostrar)`), y las reglas de `Validaciones`/`LimpiezaJson`, que se envuelven en funciones anónimas dentro del catálogo [PeliculaController.scala#L8-L40](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/controllers/PeliculaController.scala#L8-L40).
 
 ### Extractos del código
 
-**Catálogo de reglas** · [PeliculaController.scala#L9-L11](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/controllers/PeliculaController.scala#L9-L11)
+**Catálogo de reglas** · [PeliculaController.scala#L9-L11](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/controllers/PeliculaController.scala#L9-L11)
 
 ```scala
 val reglas: List[ReglaValidacion] = List(
@@ -471,7 +471,7 @@ val reglas: List[ReglaValidacion] = List(
 
 Cómo funciona: cada regla se registra con una función anónima que recibe la película y llama a la regla pura con la columna que le toca. El catálogo sigue igual con las 13 reglas.
 
-**Adaptar una regla (`conOption`) y aplicarla a cada película (`porRegistro`)** · [ReglaValidacion.scala#L23-L27](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/models/ReglaValidacion.scala#L23-L27) y [ReglaValidacion.scala#L41-L45](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/models/ReglaValidacion.scala#L41-L45)
+**Adaptar una regla (`conOption`) y aplicarla a cada película (`porRegistro`)** · [ReglaValidacion.scala#L23-L27](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/models/ReglaValidacion.scala#L23-L27) y [ReglaValidacion.scala#L41-L45](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/models/ReglaValidacion.scala#L41-L45)
 
 ```scala
 // None no trae motivo, por eso se pasa uno
@@ -491,7 +491,7 @@ private def porRegistro(nombre: String, columna: String, tipo: String)(
 
 Cómo funciona: `conOption` recibe la regla como parámetro (`PeliculaCruda => Option[A]`) y la envuelve en otra función que cambia el `None` por `Left(motivoAusencia)`. `porRegistro` aplica esa función a cada película con `map`.
 
-**Aplicar todas las reglas a la colección** · [PeliculaController.scala#L42-L55](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/controllers/PeliculaController.scala#L42-L55)
+**Aplicar todas las reglas a la colección** · [PeliculaController.scala#L42-L55](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/controllers/PeliculaController.scala#L42-L55)
 
 ```scala
 // Aplica todas las reglas y arma el resumen
@@ -512,7 +512,7 @@ def validarColeccion(coleccion: List[PeliculaCruda]): ResumenValidacion =
 
 Cómo funciona: `map` aplica cada regla a la colección y deja una lista de resultados por regla. `zip` une cada regla con sus resultados para contarlos, y `transpose` voltea la lista para tener los resultados de cada película.
 
-**Contar válidos e inválidos** · [PeliculaController.scala#L57-L63](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/controllers/PeliculaController.scala#L57-L63)
+**Contar válidos e inválidos** · [PeliculaController.scala#L57-L63](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/controllers/PeliculaController.scala#L57-L63)
 
 ```scala
 // Cuenta válidos (Right) e inválidos (Left) con foldLeft
@@ -526,7 +526,7 @@ private def contarRegla(regla: ReglaValidacion, resultados: List[Either[String, 
 
 Cómo funciona: `foldLeft` empieza en `(0, 0)` y por cada resultado suma 1 a los válidos si es `Right` o a los inválidos si es `Left`. Cuenta en una sola pasada y sin `var`.
 
-**Motivos de cada registro** · [PeliculaController.scala#L65-L71](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/main/src/main/scala/controllers/PeliculaController.scala#L65-L71)
+**Motivos de cada registro** · [PeliculaController.scala#L65-L71](https://github.com/pardo2005mp/proyecto-integrador-pfr_bd/blob/919b05e0fa1825d01229d44655b00f913810b7ff/src/main/scala/controllers/PeliculaController.scala#L65-L71)
 
 ```scala
 // Junta los motivos de las reglas que falló la película (flatMap descarta los Right)
