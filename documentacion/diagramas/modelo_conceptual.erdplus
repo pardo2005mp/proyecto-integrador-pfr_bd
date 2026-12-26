@@ -1,0 +1,2141 @@
+{
+  "diagramType": 1,
+  "data": {
+    "nodes": [
+      {
+        "id": "ent-Pelicula",
+        "type": "Entity",
+        "position": {
+          "x": 1350.0,
+          "y": 875.0
+        },
+        "data": {
+          "label": "Pelicula",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-original_title",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": -646.6333956978812,
+          "y": -173.26489617624202
+        },
+        "data": {
+          "label": "original_title",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-title",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": -528.052069490933,
+          "y": -352.83311254291857
+        },
+        "data": {
+          "label": "title",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-imdb_id",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": -363.2538691543473,
+          "y": -473.40165906468485
+        },
+        "data": {
+          "label": "imdb_id",
+          "types": {
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-id",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": -183.0754007446567,
+          "y": -539.3227392629094
+        },
+        "data": {
+          "label": "id",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-release_date",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": 0.0,
+          "y": -560.0
+        },
+        "data": {
+          "label": "release_date",
+          "types": {
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-runtime",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": 183.0754007446567,
+          "y": -539.3227392629094
+        },
+        "data": {
+          "label": "runtime",
+          "types": {
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-status",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": 363.2538691543473,
+          "y": -473.40165906468485
+        },
+        "data": {
+          "label": "status",
+          "types": {
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-adult",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": 528.052069490933,
+          "y": -352.83311254291857
+        },
+        "data": {
+          "label": "adult",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-video",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": 646.6333956978813,
+          "y": -173.2648961762419
+        },
+        "data": {
+          "label": "video",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-overview",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": -933.7678991957866,
+          "y": -91.96811080166435
+        },
+        "data": {
+          "label": "overview",
+          "types": {
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-tagline",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": -829.7380683802534,
+          "y": -375.94942772755735
+        },
+        "data": {
+          "label": "tagline",
+          "types": {
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-homepage",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": -632.1526970715877,
+          "y": -592.0756118653856
+        },
+        "data": {
+          "label": "homepage",
+          "types": {
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-poster_path",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": -389.22835919860813,
+          "y": -728.1950421972899
+        },
+        "data": {
+          "label": "poster_path",
+          "types": {
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-budget",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": -130.7956698877224,
+          "y": -792.2176894854298
+        },
+        "data": {
+          "label": "budget",
+          "types": {
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-revenue",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": 130.79566988772262,
+          "y": -792.2176894854298
+        },
+        "data": {
+          "label": "revenue",
+          "types": {
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-popularity",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": 389.22835919860813,
+          "y": -728.1950421972899
+        },
+        "data": {
+          "label": "popularity",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-vote_average",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": 632.1526970715877,
+          "y": -592.0756118653857
+        },
+        "data": {
+          "label": "vote_average",
+          "types": {
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pelicula-vote_count",
+        "parentId": "ent-Pelicula",
+        "type": "Attribute",
+        "position": {
+          "x": 829.7380683802535,
+          "y": -375.9494277275576
+        },
+        "data": {
+          "label": "vote_count",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ent-Usuario",
+        "type": "Entity",
+        "position": {
+          "x": 80.0,
+          "y": 975.0
+        },
+        "data": {
+          "label": "Usuario",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Usuario-userId",
+        "parentId": "ent-Usuario",
+        "type": "Attribute",
+        "position": {
+          "x": 0.0,
+          "y": -120.0
+        },
+        "data": {
+          "label": "userId",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ent-Actuacion",
+        "type": "Entity",
+        "position": {
+          "x": 2110.0,
+          "y": 935.0
+        },
+        "data": {
+          "label": "Actuacion",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Actuacion-credit_id",
+        "parentId": "ent-Actuacion",
+        "type": "Attribute",
+        "position": {
+          "x": -175.0,
+          "y": -120.0
+        },
+        "data": {
+          "label": "credit_id",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Actuacion-cast_id",
+        "parentId": "ent-Actuacion",
+        "type": "Attribute",
+        "position": {
+          "x": -55.0,
+          "y": -145.0
+        },
+        "data": {
+          "label": "cast_id",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Actuacion-character",
+        "parentId": "ent-Actuacion",
+        "type": "Attribute",
+        "position": {
+          "x": 75.0,
+          "y": -145.0
+        },
+        "data": {
+          "label": "character",
+          "types": {
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Actuacion-order",
+        "parentId": "ent-Actuacion",
+        "type": "Attribute",
+        "position": {
+          "x": 195.0,
+          "y": -120.0
+        },
+        "data": {
+          "label": "order",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ent-Trabajo",
+        "type": "Entity",
+        "position": {
+          "x": 2110.0,
+          "y": 1095.0
+        },
+        "data": {
+          "label": "Trabajo",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Trabajo-credit_id",
+        "parentId": "ent-Trabajo",
+        "type": "Attribute",
+        "position": {
+          "x": -120.0,
+          "y": 120.0
+        },
+        "data": {
+          "label": "credit_id",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Trabajo-job",
+        "parentId": "ent-Trabajo",
+        "type": "Attribute",
+        "position": {
+          "x": 0.0,
+          "y": 130.0
+        },
+        "data": {
+          "label": "job",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Trabajo-department",
+        "parentId": "ent-Trabajo",
+        "type": "Attribute",
+        "position": {
+          "x": 120.0,
+          "y": 120.0
+        },
+        "data": {
+          "label": "department",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ent-Persona",
+        "type": "Entity",
+        "position": {
+          "x": 2670.0,
+          "y": 1015.0
+        },
+        "data": {
+          "label": "Persona",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Persona-id",
+        "parentId": "ent-Persona",
+        "type": "Attribute",
+        "position": {
+          "x": 180.0,
+          "y": -115.0
+        },
+        "data": {
+          "label": "id",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Persona-name",
+        "parentId": "ent-Persona",
+        "type": "Attribute",
+        "position": {
+          "x": 210.0,
+          "y": -40.0
+        },
+        "data": {
+          "label": "name",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Persona-gender",
+        "parentId": "ent-Persona",
+        "type": "Attribute",
+        "position": {
+          "x": 210.0,
+          "y": 40.0
+        },
+        "data": {
+          "label": "gender",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Persona-profile_path",
+        "parentId": "ent-Persona",
+        "type": "Attribute",
+        "position": {
+          "x": 180.0,
+          "y": 115.0
+        },
+        "data": {
+          "label": "profile_path",
+          "types": {
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ent-Compania",
+        "type": "Entity",
+        "position": {
+          "x": 200.0,
+          "y": 1615.0
+        },
+        "data": {
+          "label": "Compania",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Compania-id",
+        "parentId": "ent-Compania",
+        "type": "Attribute",
+        "position": {
+          "x": -65.0,
+          "y": 130.0
+        },
+        "data": {
+          "label": "id",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Compania-name",
+        "parentId": "ent-Compania",
+        "type": "Attribute",
+        "position": {
+          "x": 65.0,
+          "y": 130.0
+        },
+        "data": {
+          "label": "name",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ent-Pais",
+        "type": "Entity",
+        "position": {
+          "x": 560.0,
+          "y": 1615.0
+        },
+        "data": {
+          "label": "Pais",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pais-iso_3166_1",
+        "parentId": "ent-Pais",
+        "type": "Attribute",
+        "position": {
+          "x": -65.0,
+          "y": 130.0
+        },
+        "data": {
+          "label": "iso_3166_1",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Pais-name",
+        "parentId": "ent-Pais",
+        "type": "Attribute",
+        "position": {
+          "x": 65.0,
+          "y": 130.0
+        },
+        "data": {
+          "label": "name",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ent-Idioma",
+        "type": "Entity",
+        "position": {
+          "x": 920.0,
+          "y": 1615.0
+        },
+        "data": {
+          "label": "Idioma",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Idioma-iso_639_1",
+        "parentId": "ent-Idioma",
+        "type": "Attribute",
+        "position": {
+          "x": -65.0,
+          "y": 130.0
+        },
+        "data": {
+          "label": "iso_639_1",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Idioma-name",
+        "parentId": "ent-Idioma",
+        "type": "Attribute",
+        "position": {
+          "x": 65.0,
+          "y": 130.0
+        },
+        "data": {
+          "label": "name",
+          "types": {
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ent-Coleccion",
+        "type": "Entity",
+        "position": {
+          "x": 1300.0,
+          "y": 1615.0
+        },
+        "data": {
+          "label": "Coleccion",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Coleccion-id",
+        "parentId": "ent-Coleccion",
+        "type": "Attribute",
+        "position": {
+          "x": -120.0,
+          "y": 120.0
+        },
+        "data": {
+          "label": "id",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Coleccion-name",
+        "parentId": "ent-Coleccion",
+        "type": "Attribute",
+        "position": {
+          "x": -85.0,
+          "y": 210.0
+        },
+        "data": {
+          "label": "name",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Coleccion-poster_path",
+        "parentId": "ent-Coleccion",
+        "type": "Attribute",
+        "position": {
+          "x": 80.0,
+          "y": 210.0
+        },
+        "data": {
+          "label": "poster_path",
+          "types": {
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Coleccion-backdrop_path",
+        "parentId": "ent-Coleccion",
+        "type": "Attribute",
+        "position": {
+          "x": 140.0,
+          "y": 120.0
+        },
+        "data": {
+          "label": "backdrop_path",
+          "types": {
+            "Optional": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ent-Genero",
+        "type": "Entity",
+        "position": {
+          "x": 1680.0,
+          "y": 1615.0
+        },
+        "data": {
+          "label": "Genero",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Genero-id",
+        "parentId": "ent-Genero",
+        "type": "Attribute",
+        "position": {
+          "x": -65.0,
+          "y": 130.0
+        },
+        "data": {
+          "label": "id",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Genero-name",
+        "parentId": "ent-Genero",
+        "type": "Attribute",
+        "position": {
+          "x": 65.0,
+          "y": 130.0
+        },
+        "data": {
+          "label": "name",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ent-PalabraClave",
+        "type": "Entity",
+        "position": {
+          "x": 2040.0,
+          "y": 1615.0
+        },
+        "data": {
+          "label": "PalabraClave",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-PalabraClave-id",
+        "parentId": "ent-PalabraClave",
+        "type": "Attribute",
+        "position": {
+          "x": -65.0,
+          "y": 130.0
+        },
+        "data": {
+          "label": "id",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-PalabraClave-name",
+        "parentId": "ent-PalabraClave",
+        "type": "Attribute",
+        "position": {
+          "x": 65.0,
+          "y": 130.0
+        },
+        "data": {
+          "label": "name",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "rel-Califica",
+        "type": "Relationship",
+        "position": {
+          "x": 370.0,
+          "y": 975.0
+        },
+        "data": {
+          "label": "Califica",
+          "sourceEntityDetails": {
+            "id": "ent-Usuario",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "ent-Pelicula",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Califica-rating",
+        "parentId": "rel-Califica",
+        "type": "Attribute",
+        "position": {
+          "x": -100.0,
+          "y": 110.0
+        },
+        "data": {
+          "label": "rating",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "atr-Califica-timestamp",
+        "parentId": "rel-Califica",
+        "type": "Attribute",
+        "position": {
+          "x": 100.0,
+          "y": 110.0
+        },
+        "data": {
+          "label": "timestamp",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "rel-TieneReparto",
+        "type": "Relationship",
+        "position": {
+          "x": 1800.0,
+          "y": 935.0
+        },
+        "data": {
+          "label": "TieneReparto",
+          "sourceEntityDetails": {
+            "id": "ent-Pelicula",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "targetEntityDetails": {
+            "id": "ent-Actuacion",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "rel-Interpreta",
+        "type": "Relationship",
+        "position": {
+          "x": 2400.0,
+          "y": 935.0
+        },
+        "data": {
+          "label": "Interpreta",
+          "sourceEntityDetails": {
+            "id": "ent-Persona",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "targetEntityDetails": {
+            "id": "ent-Actuacion",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "rel-TieneEquipo",
+        "type": "Relationship",
+        "position": {
+          "x": 1800.0,
+          "y": 1095.0
+        },
+        "data": {
+          "label": "TieneEquipo",
+          "sourceEntityDetails": {
+            "id": "ent-Pelicula",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "targetEntityDetails": {
+            "id": "ent-Trabajo",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "rel-Desempena",
+        "type": "Relationship",
+        "position": {
+          "x": 2400.0,
+          "y": 1095.0
+        },
+        "data": {
+          "label": "Desempena",
+          "sourceEntityDetails": {
+            "id": "ent-Persona",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "targetEntityDetails": {
+            "id": "ent-Trabajo",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "rel-Produce",
+        "type": "Relationship",
+        "position": {
+          "x": 200.0,
+          "y": 1375.0
+        },
+        "data": {
+          "label": "Produce",
+          "sourceEntityDetails": {
+            "id": "ent-Compania",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "ent-Pelicula",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "rel-ProducidaEn",
+        "type": "Relationship",
+        "position": {
+          "x": 560.0,
+          "y": 1375.0
+        },
+        "data": {
+          "label": "ProducidaEn",
+          "sourceEntityDetails": {
+            "id": "ent-Pelicula",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "ent-Pais",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "rel-Habla",
+        "type": "Relationship",
+        "position": {
+          "x": 830.0,
+          "y": 1375.0
+        },
+        "data": {
+          "label": "Habla",
+          "sourceEntityDetails": {
+            "id": "ent-Pelicula",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "ent-Idioma",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "rel-IdiomaOriginal",
+        "type": "Relationship",
+        "position": {
+          "x": 1015.0,
+          "y": 1375.0
+        },
+        "data": {
+          "label": "IdiomaOriginal",
+          "sourceEntityDetails": {
+            "id": "ent-Pelicula",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "ent-Idioma",
+            "minCardinality": "Optional",
+            "maxCardinality": "One"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "rel-Pertenece",
+        "type": "Relationship",
+        "position": {
+          "x": 1300.0,
+          "y": 1375.0
+        },
+        "data": {
+          "label": "Pertenece",
+          "sourceEntityDetails": {
+            "id": "ent-Pelicula",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "ent-Coleccion",
+            "minCardinality": "Optional",
+            "maxCardinality": "One"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "rel-TieneGenero",
+        "type": "Relationship",
+        "position": {
+          "x": 1680.0,
+          "y": 1375.0
+        },
+        "data": {
+          "label": "TieneGenero",
+          "sourceEntityDetails": {
+            "id": "ent-Pelicula",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "ent-Genero",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "rel-Describe",
+        "type": "Relationship",
+        "position": {
+          "x": 2040.0,
+          "y": 1375.0
+        },
+        "data": {
+          "label": "Describe",
+          "sourceEntityDetails": {
+            "id": "ent-PalabraClave",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "ent-Pelicula",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "ent-Pelicula->atr-Pelicula-original_title",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-original_title"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-title",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-title"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-imdb_id",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-imdb_id"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-id",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-id"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-release_date",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-release_date"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-runtime",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-runtime"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-status",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-status"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-adult",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-adult"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-video",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-video"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-overview",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-overview"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-tagline",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-tagline"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-homepage",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-homepage"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-poster_path",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-poster_path"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-budget",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-budget"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-revenue",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-revenue"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-popularity",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-popularity"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-vote_average",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-vote_average"
+      },
+      {
+        "id": "ent-Pelicula->atr-Pelicula-vote_count",
+        "type": "Attribute",
+        "source": "ent-Pelicula",
+        "target": "atr-Pelicula-vote_count"
+      },
+      {
+        "id": "ent-Usuario->atr-Usuario-userId",
+        "type": "Attribute",
+        "source": "ent-Usuario",
+        "target": "atr-Usuario-userId"
+      },
+      {
+        "id": "ent-Actuacion->atr-Actuacion-credit_id",
+        "type": "Attribute",
+        "source": "ent-Actuacion",
+        "target": "atr-Actuacion-credit_id"
+      },
+      {
+        "id": "ent-Actuacion->atr-Actuacion-cast_id",
+        "type": "Attribute",
+        "source": "ent-Actuacion",
+        "target": "atr-Actuacion-cast_id"
+      },
+      {
+        "id": "ent-Actuacion->atr-Actuacion-character",
+        "type": "Attribute",
+        "source": "ent-Actuacion",
+        "target": "atr-Actuacion-character"
+      },
+      {
+        "id": "ent-Actuacion->atr-Actuacion-order",
+        "type": "Attribute",
+        "source": "ent-Actuacion",
+        "target": "atr-Actuacion-order"
+      },
+      {
+        "id": "ent-Trabajo->atr-Trabajo-credit_id",
+        "type": "Attribute",
+        "source": "ent-Trabajo",
+        "target": "atr-Trabajo-credit_id"
+      },
+      {
+        "id": "ent-Trabajo->atr-Trabajo-job",
+        "type": "Attribute",
+        "source": "ent-Trabajo",
+        "target": "atr-Trabajo-job"
+      },
+      {
+        "id": "ent-Trabajo->atr-Trabajo-department",
+        "type": "Attribute",
+        "source": "ent-Trabajo",
+        "target": "atr-Trabajo-department"
+      },
+      {
+        "id": "ent-Persona->atr-Persona-id",
+        "type": "Attribute",
+        "source": "ent-Persona",
+        "target": "atr-Persona-id"
+      },
+      {
+        "id": "ent-Persona->atr-Persona-name",
+        "type": "Attribute",
+        "source": "ent-Persona",
+        "target": "atr-Persona-name"
+      },
+      {
+        "id": "ent-Persona->atr-Persona-gender",
+        "type": "Attribute",
+        "source": "ent-Persona",
+        "target": "atr-Persona-gender"
+      },
+      {
+        "id": "ent-Persona->atr-Persona-profile_path",
+        "type": "Attribute",
+        "source": "ent-Persona",
+        "target": "atr-Persona-profile_path"
+      },
+      {
+        "id": "ent-Compania->atr-Compania-id",
+        "type": "Attribute",
+        "source": "ent-Compania",
+        "target": "atr-Compania-id"
+      },
+      {
+        "id": "ent-Compania->atr-Compania-name",
+        "type": "Attribute",
+        "source": "ent-Compania",
+        "target": "atr-Compania-name"
+      },
+      {
+        "id": "ent-Pais->atr-Pais-iso_3166_1",
+        "type": "Attribute",
+        "source": "ent-Pais",
+        "target": "atr-Pais-iso_3166_1"
+      },
+      {
+        "id": "ent-Pais->atr-Pais-name",
+        "type": "Attribute",
+        "source": "ent-Pais",
+        "target": "atr-Pais-name"
+      },
+      {
+        "id": "ent-Idioma->atr-Idioma-iso_639_1",
+        "type": "Attribute",
+        "source": "ent-Idioma",
+        "target": "atr-Idioma-iso_639_1"
+      },
+      {
+        "id": "ent-Idioma->atr-Idioma-name",
+        "type": "Attribute",
+        "source": "ent-Idioma",
+        "target": "atr-Idioma-name"
+      },
+      {
+        "id": "ent-Coleccion->atr-Coleccion-id",
+        "type": "Attribute",
+        "source": "ent-Coleccion",
+        "target": "atr-Coleccion-id"
+      },
+      {
+        "id": "ent-Coleccion->atr-Coleccion-name",
+        "type": "Attribute",
+        "source": "ent-Coleccion",
+        "target": "atr-Coleccion-name"
+      },
+      {
+        "id": "ent-Coleccion->atr-Coleccion-poster_path",
+        "type": "Attribute",
+        "source": "ent-Coleccion",
+        "target": "atr-Coleccion-poster_path"
+      },
+      {
+        "id": "ent-Coleccion->atr-Coleccion-backdrop_path",
+        "type": "Attribute",
+        "source": "ent-Coleccion",
+        "target": "atr-Coleccion-backdrop_path"
+      },
+      {
+        "id": "ent-Genero->atr-Genero-id",
+        "type": "Attribute",
+        "source": "ent-Genero",
+        "target": "atr-Genero-id"
+      },
+      {
+        "id": "ent-Genero->atr-Genero-name",
+        "type": "Attribute",
+        "source": "ent-Genero",
+        "target": "atr-Genero-name"
+      },
+      {
+        "id": "ent-PalabraClave->atr-PalabraClave-id",
+        "type": "Attribute",
+        "source": "ent-PalabraClave",
+        "target": "atr-PalabraClave-id"
+      },
+      {
+        "id": "ent-PalabraClave->atr-PalabraClave-name",
+        "type": "Attribute",
+        "source": "ent-PalabraClave",
+        "target": "atr-PalabraClave-name"
+      },
+      {
+        "id": "rel-Califica->ent-Usuario;ent-Usuario->ent-Pelicula",
+        "type": "Relationship",
+        "source": "rel-Califica",
+        "target": "ent-Usuario",
+        "data": {
+          "id": "rel-Califica->ent-Usuario",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-Califica->ent-Pelicula;ent-Usuario->ent-Pelicula",
+        "type": "Relationship",
+        "source": "rel-Califica",
+        "target": "ent-Pelicula",
+        "data": {
+          "id": "rel-Califica->ent-Pelicula",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-Califica->atr-Califica-rating",
+        "type": "Attribute",
+        "source": "rel-Califica",
+        "target": "atr-Califica-rating"
+      },
+      {
+        "id": "rel-Califica->atr-Califica-timestamp",
+        "type": "Attribute",
+        "source": "rel-Califica",
+        "target": "atr-Califica-timestamp"
+      },
+      {
+        "id": "rel-TieneReparto->ent-Pelicula;ent-Pelicula->ent-Actuacion",
+        "type": "Relationship",
+        "source": "rel-TieneReparto",
+        "target": "ent-Pelicula",
+        "data": {
+          "id": "rel-TieneReparto->ent-Pelicula",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "rel-TieneReparto->ent-Actuacion;ent-Pelicula->ent-Actuacion",
+        "type": "Relationship",
+        "source": "rel-TieneReparto",
+        "target": "ent-Actuacion",
+        "data": {
+          "id": "rel-TieneReparto->ent-Actuacion",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-Interpreta->ent-Persona;ent-Persona->ent-Actuacion",
+        "type": "Relationship",
+        "source": "rel-Interpreta",
+        "target": "ent-Persona",
+        "data": {
+          "id": "rel-Interpreta->ent-Persona",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "rel-Interpreta->ent-Actuacion;ent-Persona->ent-Actuacion",
+        "type": "Relationship",
+        "source": "rel-Interpreta",
+        "target": "ent-Actuacion",
+        "data": {
+          "id": "rel-Interpreta->ent-Actuacion",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-TieneEquipo->ent-Pelicula;ent-Pelicula->ent-Trabajo",
+        "type": "Relationship",
+        "source": "rel-TieneEquipo",
+        "target": "ent-Pelicula",
+        "data": {
+          "id": "rel-TieneEquipo->ent-Pelicula",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "rel-TieneEquipo->ent-Trabajo;ent-Pelicula->ent-Trabajo",
+        "type": "Relationship",
+        "source": "rel-TieneEquipo",
+        "target": "ent-Trabajo",
+        "data": {
+          "id": "rel-TieneEquipo->ent-Trabajo",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-Desempena->ent-Persona;ent-Persona->ent-Trabajo",
+        "type": "Relationship",
+        "source": "rel-Desempena",
+        "target": "ent-Persona",
+        "data": {
+          "id": "rel-Desempena->ent-Persona",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "rel-Desempena->ent-Trabajo;ent-Persona->ent-Trabajo",
+        "type": "Relationship",
+        "source": "rel-Desempena",
+        "target": "ent-Trabajo",
+        "data": {
+          "id": "rel-Desempena->ent-Trabajo",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-Produce->ent-Compania;ent-Compania->ent-Pelicula",
+        "type": "Relationship",
+        "source": "rel-Produce",
+        "target": "ent-Compania",
+        "data": {
+          "id": "rel-Produce->ent-Compania",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-Produce->ent-Pelicula;ent-Compania->ent-Pelicula",
+        "type": "Relationship",
+        "source": "rel-Produce",
+        "target": "ent-Pelicula",
+        "data": {
+          "id": "rel-Produce->ent-Pelicula",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-ProducidaEn->ent-Pelicula;ent-Pelicula->ent-Pais",
+        "type": "Relationship",
+        "source": "rel-ProducidaEn",
+        "target": "ent-Pelicula",
+        "data": {
+          "id": "rel-ProducidaEn->ent-Pelicula",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-ProducidaEn->ent-Pais;ent-Pelicula->ent-Pais",
+        "type": "Relationship",
+        "source": "rel-ProducidaEn",
+        "target": "ent-Pais",
+        "data": {
+          "id": "rel-ProducidaEn->ent-Pais",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-Habla->ent-Pelicula;ent-Pelicula->ent-Idioma",
+        "type": "Relationship",
+        "source": "rel-Habla",
+        "target": "ent-Pelicula",
+        "data": {
+          "id": "rel-Habla->ent-Pelicula",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-Habla->ent-Idioma;ent-Pelicula->ent-Idioma",
+        "type": "Relationship",
+        "source": "rel-Habla",
+        "target": "ent-Idioma",
+        "data": {
+          "id": "rel-Habla->ent-Idioma",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-IdiomaOriginal->ent-Pelicula;ent-Pelicula->ent-Idioma",
+        "type": "Relationship",
+        "source": "rel-IdiomaOriginal",
+        "target": "ent-Pelicula",
+        "data": {
+          "id": "rel-IdiomaOriginal->ent-Pelicula",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-IdiomaOriginal->ent-Idioma;ent-Pelicula->ent-Idioma",
+        "type": "Relationship",
+        "source": "rel-IdiomaOriginal",
+        "target": "ent-Idioma",
+        "data": {
+          "id": "rel-IdiomaOriginal->ent-Idioma",
+          "minCardinality": "Optional",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "rel-Pertenece->ent-Pelicula;ent-Pelicula->ent-Coleccion",
+        "type": "Relationship",
+        "source": "rel-Pertenece",
+        "target": "ent-Pelicula",
+        "data": {
+          "id": "rel-Pertenece->ent-Pelicula",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-Pertenece->ent-Coleccion;ent-Pelicula->ent-Coleccion",
+        "type": "Relationship",
+        "source": "rel-Pertenece",
+        "target": "ent-Coleccion",
+        "data": {
+          "id": "rel-Pertenece->ent-Coleccion",
+          "minCardinality": "Optional",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "rel-TieneGenero->ent-Pelicula;ent-Pelicula->ent-Genero",
+        "type": "Relationship",
+        "source": "rel-TieneGenero",
+        "target": "ent-Pelicula",
+        "data": {
+          "id": "rel-TieneGenero->ent-Pelicula",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-TieneGenero->ent-Genero;ent-Pelicula->ent-Genero",
+        "type": "Relationship",
+        "source": "rel-TieneGenero",
+        "target": "ent-Genero",
+        "data": {
+          "id": "rel-TieneGenero->ent-Genero",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-Describe->ent-PalabraClave;ent-PalabraClave->ent-Pelicula",
+        "type": "Relationship",
+        "source": "rel-Describe",
+        "target": "ent-PalabraClave",
+        "data": {
+          "id": "rel-Describe->ent-PalabraClave",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "rel-Describe->ent-Pelicula;ent-PalabraClave->ent-Pelicula",
+        "type": "Relationship",
+        "source": "rel-Describe",
+        "target": "ent-Pelicula",
+        "data": {
+          "id": "rel-Describe->ent-Pelicula",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "Many"
+        }
+      }
+    ],
+    "viewport": {
+      "x": 0,
+      "y": 0,
+      "zoom": 0.5
+    }
+  },
+  "name": "Modelo conceptual - peliculas"
+}
