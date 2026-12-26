@@ -2,17 +2,19 @@ package utils
 
 import io.circe.{Decoder, Json}
 import io.circe.parser.parse
-import models.{Coleccion, Genero, Idioma}
+import models.{Coleccion, Genero, Idioma, Pais}
 import scala.util.matching.Regex
 
-// Reglas para las columnas JSON (genres, spoken_languages, belongs_to_collection).
+// Reglas para las columnas JSON (genres, spoken_languages, production_countries, belongs_to_collection).
 // El CSV trae formato de Python (comillas simples, None, \xa0), así que primero
 // se convierte a JSON y después se lee con Circe.
 object LimpiezaJson:
 
-  // Cadenas con comillas simples o dobles, y las palabras None/True/False
+  // Cadenas con comillas simples o dobles, y las palabras None/True/False.
+  // Avance 2: forma "desenrollada" ([^'\\]* por bloques) para que un texto muy largo
+  // no desborde la pila de Java (antes, con unos 2000 caracteres daba StackOverflowError)
   private val patronToken: Regex =
-    """'(?:[^'\\]|\\.)*'|"(?:[^"\\]|\\.)*"|\bNone\b|\bTrue\b|\bFalse\b""".r
+    """'[^'\\]*(?:\\.[^'\\]*)*'|"[^"\\]*(?:\\.[^"\\]*)*"|\bNone\b|\bTrue\b|\bFalse\b""".r
 
   // Dentro de una cadena: comillas dobles o escapes (\x.., \', \\)
   private val patronEscape: Regex = ("\"|" + """\\(?:x[0-9a-fA-F]{2}|.)""").r
@@ -20,6 +22,7 @@ object LimpiezaJson:
   given Decoder[Genero] = Decoder.forProduct2[Genero, Int, String]("id", "name")(Genero.apply)
   given Decoder[Idioma] = Decoder.forProduct2[Idioma, String, String]("iso_639_1", "name")(Idioma.apply)
   given Decoder[Coleccion] = Decoder.forProduct2[Coleccion, Int, String]("id", "name")(Coleccion.apply)
+  given Decoder[Pais] = Decoder.forProduct2[Pais, String, String]("iso_3166_1", "name")(Pais.apply)
 
   // Se cambia token por token y no todas las comillas de golpe,
   // para no romper textos como "O'Reilly"
@@ -55,6 +58,10 @@ object LimpiezaJson:
 
   def validarIdiomas(texto: String): Either[String, List[Idioma]] =
     decodificarLista[Idioma](texto, "spoken_languages")
+
+  // Avance 2. Ej. id 168742 trae "Lao People's Democratic Republic" con apóstrofo
+  def validarPaises(texto: String): Either[String, List[Pais]] =
+    decodificarLista[Pais](texto, "production_countries")
 
   // Vacío = la película no tiene saga -> Right(None). Cortado -> Left.
   def validarColeccion(texto: String): Either[String, Option[Coleccion]] =
