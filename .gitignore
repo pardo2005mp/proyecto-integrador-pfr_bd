@@ -2,6 +2,8 @@
 # Solo se versiona data/muestra.csv. data/raw/ queda para otras copias locales.
 data/pi_movies_complete.csv
 data/raw/
+# Archivo pequeño del profesor (~6 MB) para probar más rápido; también se descarga aparte
+data/pi_movies_small.csv
 
 # Compilación de sbt
 target/
