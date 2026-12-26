@@ -1,7 +1,10 @@
 package models
 
 // Fila del CSV tal como viene: todo en String y con los espacios de relleno.
-// Por ahora solo las 13 columnas que usan las reglas del avance 1.
+// Las 13 primeras son las que usan las reglas del avance 1. Las demás se agregaron
+// en el avance 2 para armar la Pelicula; tienen "" por defecto para que la colección
+// de prueba del avance 1 siga igual.
+// ratings, cast, crew, keywords y production_companies no se guardan.
 final case class PeliculaCruda(
     id: String,
     imdbId: String,
@@ -15,5 +18,15 @@ final case class PeliculaCruda(
     status: String,
     genres: String,
     spokenLanguages: String,
-    belongsToCollection: String
+    belongsToCollection: String,
+    originalTitle: String = "",
+    originalLanguage: String = "",
+    overview: String = "",
+    tagline: String = "",
+    homepage: String = "",
+    posterPath: String = "",
+    popularity: String = "",
+    adult: String = "",
+    video: String = "",
+    productionCountries: String = ""
 )

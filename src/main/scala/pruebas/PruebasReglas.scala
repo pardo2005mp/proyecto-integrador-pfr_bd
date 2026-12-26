@@ -260,17 +260,17 @@ object PruebasReglas:
       )
     )
 
-  // Auxiliares
+  // Auxiliares (también los usa PruebasLimpieza)
 
   // Compara con el valor esperado
-  private def igual[A](funcion: String, entrada: String, obtenido: A, esperado: A): CasoPrueba =
+  def igual[A](funcion: String, entrada: String, obtenido: A, esperado: A): CasoPrueba =
     CasoPrueba(funcion, entrada, obtenido, obtenido == esperado)
 
   // Revisa con una condición (para Failure y Left)
-  private def cumple[A](funcion: String, entrada: String, obtenido: A)(condicion: A => Boolean): CasoPrueba =
+  def cumple[A](funcion: String, entrada: String, obtenido: A)(condicion: A => Boolean): CasoPrueba =
     CasoPrueba(funcion, entrada, obtenido, condicion(obtenido))
 
-  private def mostrar(caso: CasoPrueba): Unit =
+  def mostrar(caso: CasoPrueba): Unit =
     val marca = if caso.aprobado then "[OK]   " else "[FALLA]"
     println(s"$marca ${caso.funcion}")
     println(s"        entrada:   ${caso.entrada}")
