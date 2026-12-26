@@ -10,3 +10,6 @@ final case class Idioma(codigoIso: String, nombre: String)
 
 // belongs_to_collection (no guardamos poster_path ni backdrop_path)
 final case class Coleccion(id: Int, nombre: String)
+
+// production_countries: {'iso_3166_1': 'GB', 'name': 'United Kingdom'} (avance 2)
+final case class Pais(codigoIso: String, nombre: String)
