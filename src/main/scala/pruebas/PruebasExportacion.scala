@@ -14,7 +14,7 @@ import utils.LimpiezaJson.given
 
 // Pruebas del proyecto completo: columnas JSON nuevas, recuperación de listas cortadas
 // y filas que van a los CSV. Usan filas reales (Ocean's Eleven y data/muestra.csv) y casos construidos.
-// Se corre con: sbt "runMain pruebas.PruebasExportacion"
+// Se corren con la opción 10 del menú de Main
 object PruebasExportacion:
 
   import PruebasReglas.{cumple, igual, mostrar}

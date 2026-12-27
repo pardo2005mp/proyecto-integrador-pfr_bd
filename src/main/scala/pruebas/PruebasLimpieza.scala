@@ -11,7 +11,7 @@ import java.time.LocalDate
 // Pruebas del avance 2: lectura con kantan.csv, conversión a Pelicula y resumen.
 // Usan data/muestra.csv (19 filas reales), filas reales copiadas del dataset completo
 // y algunos casos construidos (se indica cuáles).
-// Se corre con: sbt "runMain pruebas.PruebasLimpieza"
+// Se corren con la opción 10 del menú de Main
 object PruebasLimpieza:
 
   import PruebasReglas.{cumple, igual, mostrar}

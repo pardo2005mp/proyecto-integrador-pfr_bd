@@ -11,7 +11,7 @@ import scala.util.Success
 final case class CasoPrueba(funcion: String, entrada: String, obtenido: Any, aprobado: Boolean)
 
 // Pruebas de cada regla con valores reales del dataset y de toda la colección.
-// Se corre con: sbt "runMain pruebas.PruebasReglas"
+// Se corren con la opción 10 del menú de Main
 object PruebasReglas:
 
   import DatosPrueba.*

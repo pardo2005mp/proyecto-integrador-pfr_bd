@@ -4,8 +4,7 @@ import exportacion.ExportadorCsv
 import views.ConsolaView
 
 // BD-09: crea la base peliculas_db vacía con sql/01_crear_base.sql (si ya existe, la borra).
-// Usa el usuario y la clave de src/main/resources/credenciales.conf.
-//   sbt "runMain CrearBaseDatos"
+// Opción 6 del menú de Main. Usa el usuario y la clave de src/main/resources/credenciales.conf
 object CrearBaseDatos:
 
   private val scriptPorDefecto = "sql/01_crear_base.sql"

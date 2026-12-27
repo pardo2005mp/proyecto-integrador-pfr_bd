@@ -4,8 +4,7 @@ import controllers.PeliculaController
 import views.ConsolaView
 
 // Reporte del avance 1: las 13 reglas sobre la colección de prueba de 19 películas.
-// Antes estaba en Main; desde el avance 2 Main limpia el dataset completo.
-// Se corre con: sbt "runMain pruebas.ReporteColeccion"
+// No está en el menú de Main: se ejecuta con Run sobre este objeto en IntelliJ
 object ReporteColeccion:
 
   def main(args: Array[String]): Unit =

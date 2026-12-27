@@ -5,7 +5,7 @@ import lectura.LectorCsv
 import views.ConsolaView
 
 // PFR-04: análisis descriptivo del dataset, antes (crudo) y después (depurado) de la limpieza
-//   sbt "runMain AnalizarDatos"
+// Opción 3 del menú de Main
 object AnalizarDatos:
 
   private val rutaPorDefecto = "data/pi_movies_complete.csv"

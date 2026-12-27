@@ -6,7 +6,7 @@ import views.ConsolaView
 
 // BD-11: prueba de concepto NoSQL. Lee las películas de MySQL y las guarda como documentos en MongoDB
 // (base peliculas_nosql, colección peliculas); después hace dos consultas y una agregación.
-//   sbt "runMain PruebaNoSql"
+// Opción 9 del menú de Main. Necesita la base cargada y MongoDB en el puerto 27017
 object PruebaNoSql:
 
   def main(args: Array[String]): Unit =

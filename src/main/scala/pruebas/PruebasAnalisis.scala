@@ -6,7 +6,7 @@ import models.ResumenNumerico
 
 // Pruebas de PFR-04 (estadística descriptiva) y PFR-05 (texto del script SQL).
 // Los casos son construidos y se pueden comprobar a mano.
-// Se corre con: sbt "runMain pruebas.PruebasAnalisis"
+// Se corren con la opción 10 del menú de Main
 object PruebasAnalisis:
 
   import PruebasReglas.{cumple, igual, mostrar}

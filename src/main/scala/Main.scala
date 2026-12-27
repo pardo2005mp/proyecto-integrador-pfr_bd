@@ -5,7 +5,7 @@ import scala.util.{Failure, Success, Try}
 import views.ConsolaView
 
 // Punto de entrada del proyecto: un menú para ejecutar todo en orden o cada parte por separado.
-// Se abre con el botón Run de IntelliJ sobre Main (o con sbt run). Otro dataset: sbt "run data/muestra.csv"
+// Se ejecuta con Run en IntelliJ. Para usar otro dataset se pone su ruta como argumento del programa.
 // Para MySQL hace falta src/main/resources/credenciales.conf (copia de credenciales.ejemplo.conf con la clave).
 object Main:
 

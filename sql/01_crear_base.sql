@@ -5,12 +5,9 @@
 --
 -- OJO: si la base peliculas_db ya existe, la borra y la crea vacía. Así el script
 -- se puede ejecutar otra vez antes de volver a cargar los datos.
---   Workbench: File > Open SQL Script... y ejecutar todo (el rayo)
---   Consola:   mysql -u root -p -e "source sql/01_crear_base.sql"
---              (en PowerShell no existe "<"; con source funciona en cualquier consola)
--- Después se cargan los datos limpios:
---   sbt "runMain ExportarCsv"      (escribe un CSV por tabla en data/salida/)
---   sbt "runMain CargarBaseDatos"  (los inserta con el pool de conexiones)
+-- Lo ejecuta la opción 6 del menú de Main. También se puede abrir en Workbench
+-- (File > Open SQL Script) y ejecutar todo con el rayo.
+-- Después se cargan los datos limpios con las opciones 4 y 7 del menú.
 -- =============================================================================
 
 DROP DATABASE IF EXISTS peliculas_db;

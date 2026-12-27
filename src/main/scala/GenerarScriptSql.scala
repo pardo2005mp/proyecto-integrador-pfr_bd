@@ -2,8 +2,7 @@ import exportacion.GeneradorSql
 import views.ConsolaView
 
 // PFR-05: genera el script SQL que carga los datos depurados, a partir de los CSV de data/salida/
-//   sbt "runMain ExportarCsv"        (primero: escribe los CSV limpios)
-//   sbt "runMain GenerarScriptSql"   (escribe data/salida/carga_peliculas.sql)
+// Opción 5 del menú de Main. Usa los CSV que deja la opción 4 y escribe data/salida/carga_peliculas.sql
 object GenerarScriptSql:
 
   private val carpetaPorDefecto = "data/salida"

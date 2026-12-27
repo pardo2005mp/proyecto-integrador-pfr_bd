@@ -8,8 +8,8 @@
 
 USE peliculas_db;
 
--- 1. Filas por tabla. "esperado" es lo que escribió sbt "runMain ExportarCsv"
---    en data/salida/ (una fila por línea de cada CSV, sin el encabezado).
+-- 1. Filas por tabla. "esperado" son las filas de cada CSV de data/salida/
+--    que escribe la opción 4 del menú de Main, sin contar el encabezado.
 SELECT tabla, filas, esperado, filas = esperado AS cuadra
 FROM (
             SELECT 'idioma' AS tabla, COUNT(*) AS filas, 87 AS esperado FROM idioma

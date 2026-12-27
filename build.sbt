@@ -23,6 +23,6 @@ lazy val root = (project in file("."))
     ),
     // Fuentes en UTF-8 (títulos e idiomas con tildes, cirílico, chino...) y avisos útiles del compilador.
     scalacOptions ++= Seq("-encoding", "UTF-8", "-deprecation", "-feature", "-unchecked"),
-    // Hay varios puntos de entrada (Main y los de pruebas/); `sbt run` ejecuta Main.
+    // Hay varios objetos con main (Main y los de pruebas/). El programa principal es Main
     Compile / run / mainClass := Some("Main")
   )

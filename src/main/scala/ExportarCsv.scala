@@ -2,8 +2,7 @@ import controllers.ExportacionController
 import views.ConsolaView
 
 // Proyecto completo: limpia el dataset y escribe un CSV por tabla del modelo lógico en data/salida/
-//   sbt "runMain ExportarCsv"                                 (data/pi_movies_complete.csv)
-//   sbt "runMain ExportarCsv data/muestra.csv data/prueba"   (otro archivo y otra carpeta)
+// Opción 4 del menú de Main
 object ExportarCsv:
 
   private val rutaPorDefecto = "data/pi_movies_complete.csv"

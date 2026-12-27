@@ -69,7 +69,7 @@ object GeneradorSql:
 
   def generar(carpetaCsv: String, archivoSql: String): Either[String, List[TablaScript]] =
     val faltan = ExportadorCsv.ordenDeCarga.filterNot(tabla => File(carpetaCsv, s"$tabla.csv").isFile)
-    if faltan.nonEmpty then Left(s"Faltan CSV en $carpetaCsv (${faltan.mkString(", ")}): primero ejecute sbt \"runMain ExportarCsv\"")
+    if faltan.nonEmpty then Left(s"Faltan CSV en $carpetaCsv: ${faltan.mkString(", ")}. Primero hay que exportar los CSV (opción 4 del menú)")
     else
       Try(Using.resource(PrintWriter(File(archivoSql), StandardCharsets.UTF_8)) { salida =>
         salida.print(encabezado)

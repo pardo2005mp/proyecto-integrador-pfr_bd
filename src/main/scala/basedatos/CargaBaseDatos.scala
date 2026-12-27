@@ -69,7 +69,7 @@ object CargaBaseDatos:
   private def abrir(archivo: File): Resource[IO, Lector] =
     Resource.eval(
       IO.raiseUnless(archivo.isFile)(
-        IllegalStateException(s"no existe ${archivo.getPath}; primero ejecute sbt \"runMain ExportarCsv\"")
+        IllegalStateException(s"no existe ${archivo.getPath}. Primero hay que exportar los CSV (opción 4 del menú)")
       )
     ) *> Resource.fromAutoCloseable(IO.blocking(archivo.asCsvReader[List[String]](rfc)))
 

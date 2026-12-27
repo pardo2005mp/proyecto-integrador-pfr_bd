@@ -6,8 +6,7 @@ import models.CalificacionUsuario
 import views.ConsolaView
 
 // PFR-06: consultas a la base peliculas_db desde Scala (doobie + pool HikariCP).
-// Antes la base debe estar creada y cargada (ver sql/README.md).
-//   sbt "runMain ExplotarDatos"
+// Opción 8 del menú de Main. La base tiene que estar creada y cargada (opciones 6 y 7)
 object ExplotarDatos:
 
   // Usuario que no existe en el dataset (los ids llegan a 270896): sirve para probar INSERT, UPDATE y DELETE
