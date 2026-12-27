@@ -4,13 +4,14 @@ Paso del [modelo entidad-relación](../modelo_entidad_relacion/README.md) (BD-05
 
 | Archivo | Para qué |
 |---|---|
-| [`modelo_logico.png`](modelo_logico.png) | Diagrama en alta resolución (3220 × 1692 px) |
-| [`modelo_logico.svg`](modelo_logico.svg) | El mismo diagrama en vectorial (no pierde calidad al ampliar) |
+| [`modelo_logico.png`](modelo_logico.png) | Modelo lógico (BD-07): tablas, claves y relaciones, sin tipos (3275 × 1798 px) |
+| [`modelo_fisico.png`](modelo_fisico.png) | Modelo final en 3FN (BD-09): lo mismo con el tipo de MySQL de cada columna (4075 × 1798 px) |
+| [`modelo_logico.svg`](modelo_logico.svg) y [`modelo_fisico.svg`](modelo_fisico.svg) | Los mismos diagramas en vectorial (no pierden calidad al ampliar) |
 | [`modelo_logico.drawio`](modelo_logico.drawio) | Archivo editable: se abre en [diagrams.net](https://app.diagrams.net) (*File → Open from → Device*) |
 
 ![Modelo lógico relacional](modelo_logico.png)
 
-Notación pata de gallo: en cada extremo de la línea, el símbolo más cercano a la tabla es el máximo (raya = uno, pata = muchos) y el otro es el mínimo (círculo = cero, raya = uno). Son las mismas cardinalidades del modelo E/R.
+Los diagramas siguen el estilo de un diagrama EER de MySQL Workbench. La llave amarilla marca la clave primaria, el rombo rojo una clave foránea y el rombo azul las demás columnas; el rombo relleno es `NOT NULL` y el vacío admite `NULL`. La línea continua es una relación identificadora (la clave foránea es parte de la clave primaria, como en las tablas intermedias) y la punteada, una no identificadora. En cada extremo, el símbolo más cercano a la tabla es el máximo (raya = uno, pata de gallo = muchos) y el otro el mínimo (círculo = cero, raya = uno). Son las mismas cardinalidades del modelo E/R.
 
 ## 1. Esquema relacional
 
@@ -159,7 +160,9 @@ En todas las tablas, cada determinante es una clave candidata: el modelo final e
 
 **No se pierde información.** En cada descomposición la columna común es clave de una de las dos tablas (por ejemplo `genero_id` es la clave de genero y `persona_id` la de persona), así que con un JOIN se vuelve a armar la tabla original sin filas de más ni de menos. Lo que no estaba en el dataset no se inventa: las listas cortadas conservan sus elementos completos y los datos faltantes quedan en NULL.
 
-El diagrama del inicio es el modelo final en 3FN (figura 4 del informe).
+El modelo del inicio ya está en 3FN. Con los tipos de MySQL de cada columna queda así (figura 4 del informe):
+
+![Modelo final en 3FN con los tipos de MySQL](modelo_fisico.png)
 
 ## 5. Diseño físico en MySQL 8.4 (BD-09)
 

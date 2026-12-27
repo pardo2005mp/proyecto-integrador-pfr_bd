@@ -6,6 +6,8 @@ Scripts de la base `peliculas_db` (MySQL 8.4) y resultado de cargar en ella los 
 |---|---|
 | [`01_crear_base.sql`](01_crear_base.sql) | DDL. Borra y crea `peliculas_db` con 17 tablas: 17 claves primarias, 18 claves foráneas, 12 `CHECK` y 19 índices (3 `UNIQUE`) |
 | [`02_verificar_carga.sql`](02_verificar_carga.sql) | Solo consultas: conteos por tabla, filas huérfanas, reglas de la limpieza, datos faltantes, rangos, restricciones e índices |
+| [`03_consultas.sql`](03_consultas.sql) | Las 10 consultas de explotación de BD-11 (filtros, JOIN, GROUP BY con HAVING y subconsultas) |
+| `data/salida/carga_peliculas.sql` (no se sube) | Script de carga que genera el programa (PFR-05): 5 611 `INSERT` de 1 000 filas en una transacción |
 
 ## 1. Paso a paso
 
@@ -36,6 +38,8 @@ Scripts de la base `peliculas_db` (MySQL 8.4) y resultado de cargar en ella los 
    ```
 
    Si la base ya tiene datos, el programa no carga nada y pide volver a ejecutar `01_crear_base.sql` (así no se duplican filas).
+
+   Otra forma de cargar, sin el pool: `sbt "runMain GenerarScriptSql"` escribe `data/salida/carga_peliculas.sql` y MySQL lo ejecuta con `mysql -u root -p < data/salida/carga_peliculas.sql` (en PowerShell, `cmd /c "mysql -u root -p < data\salida\carga_peliculas.sql"`). En la prueba terminó sin errores en 136 s.
 
 5. **Verificar.** Abrir `sql/02_verificar_carga.sql` en Workbench y ejecutarlo, o por consola:
 

@@ -1,340 +1,422 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1610 846" width="1610" height="846" font-family="Segoe UI, Arial, sans-serif">
-<rect width="1610" height="846" fill="#ffffff"/>
-<polyline points="330.0,294.0 290.0,294.0 290.0,270.0 250.0,270.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="317.0" y1="294.0" x2="330.0" y2="286.0" stroke="#333" stroke-width="1.6"/>
-<line x1="317.0" y1="294.0" x2="330.0" y2="302.0" stroke="#333" stroke-width="1.6"/>
-<line x1="312.0" y1="287.0" x2="312.0" y2="301.0" stroke="#333" stroke-width="1.6"/>
-<line x1="257.0" y1="277.0" x2="257.0" y2="263.0" stroke="#333" stroke-width="1.6"/>
-<line x1="263.0" y1="277.0" x2="263.0" y2="263.0" stroke="#333" stroke-width="1.6"/>
-<polyline points="570.0,270.0 660.0,270.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="583.0" y1="270.0" x2="570.0" y2="278.0" stroke="#333" stroke-width="1.6"/>
-<line x1="583.0" y1="270.0" x2="570.0" y2="262.0" stroke="#333" stroke-width="1.6"/>
-<circle cx="589.0" cy="270.0" r="4.5" fill="#fff" stroke="#333" stroke-width="1.6"/>
-<line x1="653.0" y1="263.0" x2="653.0" y2="277.0" stroke="#333" stroke-width="1.6"/>
-<line x1="647.0" y1="263.0" x2="647.0" y2="277.0" stroke="#333" stroke-width="1.6"/>
-<polyline points="330.0,410.0 290.0,410.0 290.0,386.0 250.0,386.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="317.0" y1="410.0" x2="330.0" y2="402.0" stroke="#333" stroke-width="1.6"/>
-<line x1="317.0" y1="410.0" x2="330.0" y2="418.0" stroke="#333" stroke-width="1.6"/>
-<line x1="312.0" y1="403.0" x2="312.0" y2="417.0" stroke="#333" stroke-width="1.6"/>
-<line x1="257.0" y1="393.0" x2="257.0" y2="379.0" stroke="#333" stroke-width="1.6"/>
-<line x1="263.0" y1="393.0" x2="263.0" y2="379.0" stroke="#333" stroke-width="1.6"/>
-<polyline points="570.0,386.0 660.0,386.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="583.0" y1="386.0" x2="570.0" y2="394.0" stroke="#333" stroke-width="1.6"/>
-<line x1="583.0" y1="386.0" x2="570.0" y2="378.0" stroke="#333" stroke-width="1.6"/>
-<circle cx="589.0" cy="386.0" r="4.5" fill="#fff" stroke="#333" stroke-width="1.6"/>
-<line x1="653.0" y1="379.0" x2="653.0" y2="393.0" stroke="#333" stroke-width="1.6"/>
-<line x1="647.0" y1="379.0" x2="647.0" y2="393.0" stroke="#333" stroke-width="1.6"/>
-<polyline points="330.0,526.0 290.0,526.0 290.0,502.0 250.0,502.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="317.0" y1="526.0" x2="330.0" y2="518.0" stroke="#333" stroke-width="1.6"/>
-<line x1="317.0" y1="526.0" x2="330.0" y2="534.0" stroke="#333" stroke-width="1.6"/>
-<line x1="312.0" y1="519.0" x2="312.0" y2="533.0" stroke="#333" stroke-width="1.6"/>
-<line x1="257.0" y1="509.0" x2="257.0" y2="495.0" stroke="#333" stroke-width="1.6"/>
-<line x1="263.0" y1="509.0" x2="263.0" y2="495.0" stroke="#333" stroke-width="1.6"/>
-<polyline points="570.0,502.0 660.0,502.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="583.0" y1="502.0" x2="570.0" y2="510.0" stroke="#333" stroke-width="1.6"/>
-<line x1="583.0" y1="502.0" x2="570.0" y2="494.0" stroke="#333" stroke-width="1.6"/>
-<circle cx="589.0" cy="502.0" r="4.5" fill="#fff" stroke="#333" stroke-width="1.6"/>
-<line x1="653.0" y1="495.0" x2="653.0" y2="509.0" stroke="#333" stroke-width="1.6"/>
-<line x1="647.0" y1="495.0" x2="647.0" y2="509.0" stroke="#333" stroke-width="1.6"/>
-<polyline points="330.0,642.0 290.0,642.0 290.0,618.0 250.0,618.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="317.0" y1="642.0" x2="330.0" y2="634.0" stroke="#333" stroke-width="1.6"/>
-<line x1="317.0" y1="642.0" x2="330.0" y2="650.0" stroke="#333" stroke-width="1.6"/>
-<line x1="312.0" y1="635.0" x2="312.0" y2="649.0" stroke="#333" stroke-width="1.6"/>
-<line x1="257.0" y1="625.0" x2="257.0" y2="611.0" stroke="#333" stroke-width="1.6"/>
-<line x1="263.0" y1="625.0" x2="263.0" y2="611.0" stroke="#333" stroke-width="1.6"/>
-<polyline points="570.0,618.0 660.0,618.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="583.0" y1="618.0" x2="570.0" y2="626.0" stroke="#333" stroke-width="1.6"/>
-<line x1="583.0" y1="618.0" x2="570.0" y2="610.0" stroke="#333" stroke-width="1.6"/>
-<circle cx="589.0" cy="618.0" r="4.5" fill="#fff" stroke="#333" stroke-width="1.6"/>
-<line x1="653.0" y1="611.0" x2="653.0" y2="625.0" stroke="#333" stroke-width="1.6"/>
-<line x1="647.0" y1="611.0" x2="647.0" y2="625.0" stroke="#333" stroke-width="1.6"/>
-<polyline points="330.0,758.0 290.0,758.0 290.0,734.0 250.0,734.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="317.0" y1="758.0" x2="330.0" y2="750.0" stroke="#333" stroke-width="1.6"/>
-<line x1="317.0" y1="758.0" x2="330.0" y2="766.0" stroke="#333" stroke-width="1.6"/>
-<circle cx="311.0" cy="758.0" r="4.5" fill="#fff" stroke="#333" stroke-width="1.6"/>
-<line x1="257.0" y1="741.0" x2="257.0" y2="727.0" stroke="#333" stroke-width="1.6"/>
-<line x1="263.0" y1="741.0" x2="263.0" y2="727.0" stroke="#333" stroke-width="1.6"/>
-<polyline points="570.0,734.0 660.0,734.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="583.0" y1="734.0" x2="570.0" y2="742.0" stroke="#333" stroke-width="1.6"/>
-<line x1="583.0" y1="734.0" x2="570.0" y2="726.0" stroke="#333" stroke-width="1.6"/>
-<circle cx="589.0" cy="734.0" r="4.5" fill="#fff" stroke="#333" stroke-width="1.6"/>
-<line x1="653.0" y1="727.0" x2="653.0" y2="741.0" stroke="#333" stroke-width="1.6"/>
-<line x1="647.0" y1="727.0" x2="647.0" y2="741.0" stroke="#333" stroke-width="1.6"/>
-<polyline points="785.0,224.0 785.0,154.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="785.0" y1="211.0" x2="793.0" y2="224.0" stroke="#333" stroke-width="1.6"/>
-<line x1="785.0" y1="211.0" x2="777.0" y2="224.0" stroke="#333" stroke-width="1.6"/>
-<line x1="792.0" y1="206.0" x2="778.0" y2="206.0" stroke="#333" stroke-width="1.6"/>
-<line x1="778.0" y1="161.0" x2="792.0" y2="161.0" stroke="#333" stroke-width="1.6"/>
-<circle cx="785.0" cy="172.0" r="4.5" fill="#fff" stroke="#333" stroke-width="1.6"/>
-<polyline points="705.0,742.0 705.0,804.0 145.0,804.0 145.0,774.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="705.0" y1="755.0" x2="697.0" y2="742.0" stroke="#333" stroke-width="1.6"/>
-<line x1="705.0" y1="755.0" x2="713.0" y2="742.0" stroke="#333" stroke-width="1.6"/>
-<circle cx="705.0" cy="761.0" r="4.5" fill="#fff" stroke="#333" stroke-width="1.6"/>
-<line x1="138.0" y1="781.0" x2="152.0" y2="781.0" stroke="#333" stroke-width="1.6"/>
-<circle cx="145.0" cy="792.0" r="4.5" fill="#fff" stroke="#333" stroke-width="1.6"/>
-<polyline points="1010.0,294.0 910.0,294.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="997.0" y1="294.0" x2="1010.0" y2="286.0" stroke="#333" stroke-width="1.6"/>
-<line x1="997.0" y1="294.0" x2="1010.0" y2="302.0" stroke="#333" stroke-width="1.6"/>
-<circle cx="991.0" cy="294.0" r="4.5" fill="#fff" stroke="#333" stroke-width="1.6"/>
-<line x1="917.0" y1="301.0" x2="917.0" y2="287.0" stroke="#333" stroke-width="1.6"/>
-<line x1="923.0" y1="301.0" x2="923.0" y2="287.0" stroke="#333" stroke-width="1.6"/>
-<polyline points="1010.0,524.0 910.0,524.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="997.0" y1="524.0" x2="1010.0" y2="516.0" stroke="#333" stroke-width="1.6"/>
-<line x1="997.0" y1="524.0" x2="1010.0" y2="532.0" stroke="#333" stroke-width="1.6"/>
-<circle cx="991.0" cy="524.0" r="4.5" fill="#fff" stroke="#333" stroke-width="1.6"/>
-<line x1="917.0" y1="531.0" x2="917.0" y2="517.0" stroke="#333" stroke-width="1.6"/>
-<line x1="923.0" y1="531.0" x2="923.0" y2="517.0" stroke="#333" stroke-width="1.6"/>
-<polyline points="1010.0,710.0 910.0,710.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="997.0" y1="710.0" x2="1010.0" y2="702.0" stroke="#333" stroke-width="1.6"/>
-<line x1="997.0" y1="710.0" x2="1010.0" y2="718.0" stroke="#333" stroke-width="1.6"/>
-<circle cx="991.0" cy="710.0" r="4.5" fill="#fff" stroke="#333" stroke-width="1.6"/>
-<line x1="917.0" y1="717.0" x2="917.0" y2="703.0" stroke="#333" stroke-width="1.6"/>
-<line x1="923.0" y1="717.0" x2="923.0" y2="703.0" stroke="#333" stroke-width="1.6"/>
-<polyline points="1260.0,318.0 1300.0,318.0 1300.0,400.0 1340.0,400.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="1273.0" y1="318.0" x2="1260.0" y2="326.0" stroke="#333" stroke-width="1.6"/>
-<line x1="1273.0" y1="318.0" x2="1260.0" y2="310.0" stroke="#333" stroke-width="1.6"/>
-<circle cx="1279.0" cy="318.0" r="4.5" fill="#fff" stroke="#333" stroke-width="1.6"/>
-<line x1="1333.0" y1="393.0" x2="1333.0" y2="407.0" stroke="#333" stroke-width="1.6"/>
-<line x1="1327.0" y1="393.0" x2="1327.0" y2="407.0" stroke="#333" stroke-width="1.6"/>
-<polyline points="1260.0,548.0 1455.0,548.0 1455.0,488.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="1273.0" y1="548.0" x2="1260.0" y2="556.0" stroke="#333" stroke-width="1.6"/>
-<line x1="1273.0" y1="548.0" x2="1260.0" y2="540.0" stroke="#333" stroke-width="1.6"/>
-<circle cx="1279.0" cy="548.0" r="4.5" fill="#fff" stroke="#333" stroke-width="1.6"/>
-<line x1="1448.0" y1="495.0" x2="1462.0" y2="495.0" stroke="#333" stroke-width="1.6"/>
-<line x1="1448.0" y1="501.0" x2="1462.0" y2="501.0" stroke="#333" stroke-width="1.6"/>
-<polyline points="1260.0,734.0 1300.0,734.0 1300.0,740.0 1340.0,740.0" fill="none" stroke="#333" stroke-width="1.6"/>
-<line x1="1273.0" y1="734.0" x2="1260.0" y2="742.0" stroke="#333" stroke-width="1.6"/>
-<line x1="1273.0" y1="734.0" x2="1260.0" y2="726.0" stroke="#333" stroke-width="1.6"/>
-<line x1="1278.0" y1="741.0" x2="1278.0" y2="727.0" stroke="#333" stroke-width="1.6"/>
-<line x1="1333.0" y1="733.0" x2="1333.0" y2="747.0" stroke="#333" stroke-width="1.6"/>
-<line x1="1327.0" y1="733.0" x2="1327.0" y2="747.0" stroke="#333" stroke-width="1.6"/>
-<rect x="40" y="224" width="210" height="86" rx="4" fill="#ffffff" stroke="#2E75B6" stroke-width="1.8"/>
-<path d="M40,254 v-26 a4,4 0 0 1 4,-4 h202 a4,4 0 0 1 4,4 v26 z" fill="#2E75B6"/>
-<text x="145.0" y="244" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">genero</text>
-<text x="48" y="274.5" font-size="11" font-weight="700" fill="#2E75B6">PK</text>
-<text x="94" y="275.0" font-size="13.5" fill="#1a1a1a" font-weight="700">id</text>
-<rect x="41" y="282.0" width="208" height="24" fill="#f3f6fa"/>
-<text x="48" y="298.5" font-size="11" font-weight="700" fill="#2E75B6">UQ</text>
-<text x="94" y="299.0" font-size="13.5" fill="#1a1a1a">name</text>
-<rect x="330" y="224" width="240" height="86" rx="4" fill="#ffffff" stroke="#5B7FA6" stroke-width="1.8"/>
-<path d="M330,254 v-26 a4,4 0 0 1 4,-4 h232 a4,4 0 0 1 4,4 v26 z" fill="#5B7FA6"/>
-<text x="450.0" y="244" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">pelicula_genero</text>
-<text x="338" y="274.5" font-size="11" font-weight="700" fill="#5B7FA6">PK FK</text>
-<text x="384" y="275.0" font-size="13.5" fill="#1a1a1a" font-weight="700" font-style="italic">pelicula_id</text>
-<rect x="331" y="282.0" width="238" height="24" fill="#f3f6fa"/>
-<text x="338" y="298.5" font-size="11" font-weight="700" fill="#5B7FA6">PK FK</text>
-<text x="384" y="299.0" font-size="13.5" fill="#1a1a1a" font-weight="700" font-style="italic">genero_id</text>
-<rect x="40" y="340" width="210" height="86" rx="4" fill="#ffffff" stroke="#2E75B6" stroke-width="1.8"/>
-<path d="M40,370 v-26 a4,4 0 0 1 4,-4 h202 a4,4 0 0 1 4,4 v26 z" fill="#2E75B6"/>
-<text x="145.0" y="360" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">compania</text>
-<text x="48" y="390.5" font-size="11" font-weight="700" fill="#2E75B6">PK</text>
-<text x="94" y="391.0" font-size="13.5" fill="#1a1a1a" font-weight="700">id</text>
-<rect x="41" y="398.0" width="208" height="24" fill="#f3f6fa"/>
-<text x="94" y="415.0" font-size="13.5" fill="#1a1a1a">name</text>
-<rect x="330" y="340" width="240" height="86" rx="4" fill="#ffffff" stroke="#5B7FA6" stroke-width="1.8"/>
-<path d="M330,370 v-26 a4,4 0 0 1 4,-4 h232 a4,4 0 0 1 4,4 v26 z" fill="#5B7FA6"/>
-<text x="450.0" y="360" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">pelicula_compania</text>
-<text x="338" y="390.5" font-size="11" font-weight="700" fill="#5B7FA6">PK FK</text>
-<text x="384" y="391.0" font-size="13.5" fill="#1a1a1a" font-weight="700" font-style="italic">pelicula_id</text>
-<rect x="331" y="398.0" width="238" height="24" fill="#f3f6fa"/>
-<text x="338" y="414.5" font-size="11" font-weight="700" fill="#5B7FA6">PK FK</text>
-<text x="384" y="415.0" font-size="13.5" fill="#1a1a1a" font-weight="700" font-style="italic">compania_id</text>
-<rect x="40" y="456" width="210" height="86" rx="4" fill="#ffffff" stroke="#2E75B6" stroke-width="1.8"/>
-<path d="M40,486 v-26 a4,4 0 0 1 4,-4 h202 a4,4 0 0 1 4,4 v26 z" fill="#2E75B6"/>
-<text x="145.0" y="476" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">pais</text>
-<text x="48" y="506.5" font-size="11" font-weight="700" fill="#2E75B6">PK</text>
-<text x="94" y="507.0" font-size="13.5" fill="#1a1a1a" font-weight="700">iso_3166_1</text>
-<rect x="41" y="514.0" width="208" height="24" fill="#f3f6fa"/>
-<text x="48" y="530.5" font-size="11" font-weight="700" fill="#2E75B6">UQ</text>
-<text x="94" y="531.0" font-size="13.5" fill="#1a1a1a">name</text>
-<rect x="330" y="456" width="240" height="86" rx="4" fill="#ffffff" stroke="#5B7FA6" stroke-width="1.8"/>
-<path d="M330,486 v-26 a4,4 0 0 1 4,-4 h232 a4,4 0 0 1 4,4 v26 z" fill="#5B7FA6"/>
-<text x="450.0" y="476" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">pelicula_pais</text>
-<text x="338" y="506.5" font-size="11" font-weight="700" fill="#5B7FA6">PK FK</text>
-<text x="384" y="507.0" font-size="13.5" fill="#1a1a1a" font-weight="700" font-style="italic">pelicula_id</text>
-<rect x="331" y="514.0" width="238" height="24" fill="#f3f6fa"/>
-<text x="338" y="530.5" font-size="11" font-weight="700" fill="#5B7FA6">PK FK</text>
-<text x="384" y="531.0" font-size="13.5" fill="#1a1a1a" font-weight="700" font-style="italic">iso_3166_1</text>
-<rect x="40" y="572" width="210" height="86" rx="4" fill="#ffffff" stroke="#2E75B6" stroke-width="1.8"/>
-<path d="M40,602 v-26 a4,4 0 0 1 4,-4 h202 a4,4 0 0 1 4,4 v26 z" fill="#2E75B6"/>
-<text x="145.0" y="592" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">palabra_clave</text>
-<text x="48" y="622.5" font-size="11" font-weight="700" fill="#2E75B6">PK</text>
-<text x="94" y="623.0" font-size="13.5" fill="#1a1a1a" font-weight="700">id</text>
-<rect x="41" y="630.0" width="208" height="24" fill="#f3f6fa"/>
-<text x="94" y="647.0" font-size="13.5" fill="#1a1a1a">name</text>
-<rect x="330" y="572" width="240" height="86" rx="4" fill="#ffffff" stroke="#5B7FA6" stroke-width="1.8"/>
-<path d="M330,602 v-26 a4,4 0 0 1 4,-4 h232 a4,4 0 0 1 4,4 v26 z" fill="#5B7FA6"/>
-<text x="450.0" y="592" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">pelicula_palabra_clave</text>
-<text x="338" y="622.5" font-size="11" font-weight="700" fill="#5B7FA6">PK FK</text>
-<text x="384" y="623.0" font-size="13.5" fill="#1a1a1a" font-weight="700" font-style="italic">pelicula_id</text>
-<rect x="331" y="630.0" width="238" height="24" fill="#f3f6fa"/>
-<text x="338" y="646.5" font-size="11" font-weight="700" fill="#5B7FA6">PK FK</text>
-<text x="384" y="647.0" font-size="13.5" fill="#1a1a1a" font-weight="700" font-style="italic">palabra_clave_id</text>
-<rect x="40" y="688" width="210" height="86" rx="4" fill="#ffffff" stroke="#2E75B6" stroke-width="1.8"/>
-<path d="M40,718 v-26 a4,4 0 0 1 4,-4 h202 a4,4 0 0 1 4,4 v26 z" fill="#2E75B6"/>
-<text x="145.0" y="708" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">idioma</text>
-<text x="48" y="738.5" font-size="11" font-weight="700" fill="#2E75B6">PK</text>
-<text x="94" y="739.0" font-size="13.5" fill="#1a1a1a" font-weight="700">iso_639_1</text>
-<rect x="41" y="746.0" width="208" height="24" fill="#f3f6fa"/>
-<text x="94" y="763.0" font-size="13.5" fill="#1a1a1a">name</text>
-<text x="240" y="763.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<rect x="330" y="688" width="240" height="86" rx="4" fill="#ffffff" stroke="#5B7FA6" stroke-width="1.8"/>
-<path d="M330,718 v-26 a4,4 0 0 1 4,-4 h232 a4,4 0 0 1 4,4 v26 z" fill="#5B7FA6"/>
-<text x="450.0" y="708" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">pelicula_idioma</text>
-<text x="338" y="738.5" font-size="11" font-weight="700" fill="#5B7FA6">PK FK</text>
-<text x="384" y="739.0" font-size="13.5" fill="#1a1a1a" font-weight="700" font-style="italic">pelicula_id</text>
-<rect x="331" y="746.0" width="238" height="24" fill="#f3f6fa"/>
-<text x="338" y="762.5" font-size="11" font-weight="700" fill="#5B7FA6">PK FK</text>
-<text x="384" y="763.0" font-size="13.5" fill="#1a1a1a" font-weight="700" font-style="italic">iso_639_1</text>
-<rect x="660" y="20" width="250" height="134" rx="4" fill="#ffffff" stroke="#2E75B6" stroke-width="1.8"/>
-<path d="M660,50 v-26 a4,4 0 0 1 4,-4 h242 a4,4 0 0 1 4,4 v26 z" fill="#2E75B6"/>
-<text x="785.0" y="40" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">coleccion</text>
-<text x="668" y="70.5" font-size="11" font-weight="700" fill="#2E75B6">PK</text>
-<text x="714" y="71.0" font-size="13.5" fill="#1a1a1a" font-weight="700">id</text>
-<rect x="661" y="78.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="714" y="95.0" font-size="13.5" fill="#1a1a1a">name</text>
-<text x="714" y="119.0" font-size="13.5" fill="#1a1a1a">poster_path</text>
-<text x="900" y="119.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<rect x="661" y="126.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="714" y="143.0" font-size="13.5" fill="#1a1a1a">backdrop_path</text>
-<text x="900" y="143.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<rect x="660" y="224" width="250" height="518" rx="4" fill="#ffffff" stroke="#1F4E79" stroke-width="1.8"/>
-<path d="M660,254 v-26 a4,4 0 0 1 4,-4 h242 a4,4 0 0 1 4,4 v26 z" fill="#1F4E79"/>
-<text x="785.0" y="244" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">pelicula</text>
-<text x="668" y="274.5" font-size="11" font-weight="700" fill="#1F4E79">PK</text>
-<text x="714" y="275.0" font-size="13.5" fill="#1a1a1a" font-weight="700">id</text>
-<rect x="661" y="282.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="668" y="298.5" font-size="11" font-weight="700" fill="#1F4E79">UQ</text>
-<text x="714" y="299.0" font-size="13.5" fill="#1a1a1a">imdb_id</text>
-<text x="900" y="299.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<text x="714" y="323.0" font-size="13.5" fill="#1a1a1a">title</text>
-<rect x="661" y="330.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="714" y="347.0" font-size="13.5" fill="#1a1a1a">original_title</text>
-<text x="668" y="370.5" font-size="11" font-weight="700" fill="#1F4E79">FK</text>
-<text x="714" y="371.0" font-size="13.5" fill="#1a1a1a" font-style="italic">original_language</text>
-<text x="900" y="371.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<rect x="661" y="378.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="714" y="395.0" font-size="13.5" fill="#1a1a1a">overview</text>
-<text x="900" y="395.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<text x="714" y="419.0" font-size="13.5" fill="#1a1a1a">tagline</text>
-<text x="900" y="419.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<rect x="661" y="426.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="714" y="443.0" font-size="13.5" fill="#1a1a1a">homepage</text>
-<text x="900" y="443.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<text x="714" y="467.0" font-size="13.5" fill="#1a1a1a">poster_path</text>
-<text x="900" y="467.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<rect x="661" y="474.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="714" y="491.0" font-size="13.5" fill="#1a1a1a">release_date</text>
-<text x="900" y="491.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<text x="714" y="515.0" font-size="13.5" fill="#1a1a1a">runtime</text>
-<text x="900" y="515.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<rect x="661" y="522.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="714" y="539.0" font-size="13.5" fill="#1a1a1a">budget</text>
-<text x="900" y="539.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<text x="714" y="563.0" font-size="13.5" fill="#1a1a1a">revenue</text>
-<text x="900" y="563.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<rect x="661" y="570.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="714" y="587.0" font-size="13.5" fill="#1a1a1a">popularity</text>
-<text x="714" y="611.0" font-size="13.5" fill="#1a1a1a">vote_average</text>
-<text x="900" y="611.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<rect x="661" y="618.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="714" y="635.0" font-size="13.5" fill="#1a1a1a">vote_count</text>
-<text x="714" y="659.0" font-size="13.5" fill="#1a1a1a">status</text>
-<text x="900" y="659.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<rect x="661" y="666.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="714" y="683.0" font-size="13.5" fill="#1a1a1a">adult</text>
-<text x="714" y="707.0" font-size="13.5" fill="#1a1a1a">video</text>
-<rect x="661" y="714.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="668" y="730.5" font-size="11" font-weight="700" fill="#1F4E79">FK</text>
-<text x="714" y="731.0" font-size="13.5" fill="#1a1a1a" font-style="italic">coleccion_id</text>
-<text x="900" y="731.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<rect x="1010" y="224" width="250" height="182" rx="4" fill="#ffffff" stroke="#4E7D2F" stroke-width="1.8"/>
-<path d="M1010,254 v-26 a4,4 0 0 1 4,-4 h242 a4,4 0 0 1 4,4 v26 z" fill="#4E7D2F"/>
-<text x="1135.0" y="244" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">actuacion</text>
-<text x="1018" y="274.5" font-size="11" font-weight="700" fill="#4E7D2F">PK</text>
-<text x="1064" y="275.0" font-size="13.5" fill="#1a1a1a" font-weight="700">credit_id</text>
-<rect x="1011" y="282.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="1018" y="298.5" font-size="11" font-weight="700" fill="#4E7D2F">FK</text>
-<text x="1064" y="299.0" font-size="13.5" fill="#1a1a1a" font-style="italic">pelicula_id</text>
-<text x="1018" y="322.5" font-size="11" font-weight="700" fill="#4E7D2F">FK</text>
-<text x="1064" y="323.0" font-size="13.5" fill="#1a1a1a" font-style="italic">persona_id</text>
-<rect x="1011" y="330.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="1064" y="347.0" font-size="13.5" fill="#1a1a1a">cast_id</text>
-<text x="1064" y="371.0" font-size="13.5" fill="#1a1a1a">character_name</text>
-<text x="1250" y="371.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<rect x="1011" y="378.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="1064" y="395.0" font-size="13.5" fill="#1a1a1a">cast_order</text>
-<rect x="1010" y="454" width="250" height="158" rx="4" fill="#ffffff" stroke="#4E7D2F" stroke-width="1.8"/>
-<path d="M1010,484 v-26 a4,4 0 0 1 4,-4 h242 a4,4 0 0 1 4,4 v26 z" fill="#4E7D2F"/>
-<text x="1135.0" y="474" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">trabajo</text>
-<text x="1018" y="504.5" font-size="11" font-weight="700" fill="#4E7D2F">PK</text>
-<text x="1064" y="505.0" font-size="13.5" fill="#1a1a1a" font-weight="700">credit_id</text>
-<rect x="1011" y="512.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="1018" y="528.5" font-size="11" font-weight="700" fill="#4E7D2F">FK</text>
-<text x="1064" y="529.0" font-size="13.5" fill="#1a1a1a" font-style="italic">pelicula_id</text>
-<text x="1018" y="552.5" font-size="11" font-weight="700" fill="#4E7D2F">FK</text>
-<text x="1064" y="553.0" font-size="13.5" fill="#1a1a1a" font-style="italic">persona_id</text>
-<rect x="1011" y="560.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="1064" y="577.0" font-size="13.5" fill="#1a1a1a">department</text>
-<text x="1064" y="601.0" font-size="13.5" fill="#1a1a1a">job</text>
-<rect x="1010" y="664" width="250" height="134" rx="4" fill="#ffffff" stroke="#B4591A" stroke-width="1.8"/>
-<path d="M1010,694 v-26 a4,4 0 0 1 4,-4 h242 a4,4 0 0 1 4,4 v26 z" fill="#B4591A"/>
-<text x="1135.0" y="684" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">calificacion</text>
-<text x="1018" y="714.5" font-size="11" font-weight="700" fill="#B4591A">PK FK</text>
-<text x="1064" y="715.0" font-size="13.5" fill="#1a1a1a" font-weight="700" font-style="italic">pelicula_id</text>
-<rect x="1011" y="722.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="1018" y="738.5" font-size="11" font-weight="700" fill="#B4591A">PK FK</text>
-<text x="1064" y="739.0" font-size="13.5" fill="#1a1a1a" font-weight="700" font-style="italic">user_id</text>
-<text x="1064" y="763.0" font-size="13.5" fill="#1a1a1a">rating</text>
-<rect x="1011" y="770.0" width="248" height="24" fill="#f3f6fa"/>
-<text x="1064" y="787.0" font-size="13.5" fill="#1a1a1a">timestamp</text>
-<rect x="1340" y="354" width="230" height="134" rx="4" fill="#ffffff" stroke="#4E7D2F" stroke-width="1.8"/>
-<path d="M1340,384 v-26 a4,4 0 0 1 4,-4 h222 a4,4 0 0 1 4,4 v26 z" fill="#4E7D2F"/>
-<text x="1455.0" y="374" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">persona</text>
-<text x="1348" y="404.5" font-size="11" font-weight="700" fill="#4E7D2F">PK</text>
-<text x="1394" y="405.0" font-size="13.5" fill="#1a1a1a" font-weight="700">id</text>
-<rect x="1341" y="412.0" width="228" height="24" fill="#f3f6fa"/>
-<text x="1394" y="429.0" font-size="13.5" fill="#1a1a1a">name</text>
-<text x="1394" y="453.0" font-size="13.5" fill="#1a1a1a">gender</text>
-<rect x="1341" y="460.0" width="228" height="24" fill="#f3f6fa"/>
-<text x="1394" y="477.0" font-size="13.5" fill="#1a1a1a">profile_path</text>
-<text x="1560" y="477.0" text-anchor="end" font-size="11" fill="#7a7a7a">NULL</text>
-<rect x="1340" y="694" width="230" height="62" rx="4" fill="#ffffff" stroke="#B4591A" stroke-width="1.8"/>
-<path d="M1340,724 v-26 a4,4 0 0 1 4,-4 h222 a4,4 0 0 1 4,4 v26 z" fill="#B4591A"/>
-<text x="1455.0" y="714" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">usuario</text>
-<text x="1348" y="744.5" font-size="11" font-weight="700" fill="#B4591A">PK</text>
-<text x="1394" y="745.0" font-size="13.5" fill="#1a1a1a" font-weight="700">user_id</text>
-<text x="40" y="44" font-size="22" font-weight="700" fill="#1F4E79">Modelo lógico relacional (3FN) - peliculas_db</text>
-<text x="40" y="70" font-size="13.5" fill="#444">17 tablas: 11 entidades del modelo E/R + 6 tablas para las relaciones N:M</text>
-<text x="40" y="92" font-size="13.5" fill="#444">PK clave primaria (negrita) · FK clave foránea (cursiva) · UQ única · NULL = admite nulos</text>
-<rect x="1010" y="26" width="560" height="142" rx="4" fill="#fafafa" stroke="#bbb"/>
-<text x="1022" y="48" font-size="13.5" font-weight="700" fill="#333">Cardinalidad (pata de gallo)</text>
-<line x1="1030" y1="72" x2="1090" y2="72" stroke="#333" stroke-width="1.6"/>
-<line x1="1083.0" y1="65.0" x2="1083.0" y2="79.0" stroke="#333" stroke-width="1.6"/>
-<line x1="1077.0" y1="65.0" x2="1077.0" y2="79.0" stroke="#333" stroke-width="1.6"/>
-<text x="1102" y="76.5" font-size="12.5" fill="#333">exactamente uno</text>
-<line x1="1030" y1="96" x2="1090" y2="96" stroke="#333" stroke-width="1.6"/>
-<line x1="1083.0" y1="89.0" x2="1083.0" y2="103.0" stroke="#333" stroke-width="1.6"/>
-<circle cx="1072.0" cy="96.0" r="4.5" fill="#fff" stroke="#333" stroke-width="1.6"/>
-<text x="1102" y="100.5" font-size="12.5" fill="#333">cero o uno</text>
-<line x1="1030" y1="120" x2="1090" y2="120" stroke="#333" stroke-width="1.6"/>
-<line x1="1077.0" y1="120.0" x2="1090.0" y2="112.0" stroke="#333" stroke-width="1.6"/>
-<line x1="1077.0" y1="120.0" x2="1090.0" y2="128.0" stroke="#333" stroke-width="1.6"/>
-<line x1="1072.0" y1="113.0" x2="1072.0" y2="127.0" stroke="#333" stroke-width="1.6"/>
-<text x="1102" y="124.5" font-size="12.5" fill="#333">uno o muchos</text>
-<line x1="1030" y1="144" x2="1090" y2="144" stroke="#333" stroke-width="1.6"/>
-<line x1="1077.0" y1="144.0" x2="1090.0" y2="136.0" stroke="#333" stroke-width="1.6"/>
-<line x1="1077.0" y1="144.0" x2="1090.0" y2="152.0" stroke="#333" stroke-width="1.6"/>
-<circle cx="1071.0" cy="144.0" r="4.5" fill="#fff" stroke="#333" stroke-width="1.6"/>
-<text x="1102" y="148.5" font-size="12.5" fill="#333">cero o muchos</text>
-<rect x="1300" y="56" width="16" height="12" rx="2" fill="#1F4E79"/>
-<text x="1324" y="67" font-size="12.5" fill="#333">película</text>
-<rect x="1300" y="76" width="16" height="12" rx="2" fill="#2E75B6"/>
-<text x="1324" y="87" font-size="12.5" fill="#333">catálogos (columnas JSON)</text>
-<rect x="1300" y="96" width="16" height="12" rx="2" fill="#5B7FA6"/>
-<text x="1324" y="107" font-size="12.5" fill="#333">tablas intermedias N:M</text>
-<rect x="1300" y="116" width="16" height="12" rx="2" fill="#4E7D2F"/>
-<text x="1324" y="127" font-size="12.5" fill="#333">reparto, equipo y personas</text>
-<rect x="1300" y="136" width="16" height="12" rx="2" fill="#B4591A"/>
-<text x="1324" y="147" font-size="12.5" fill="#333">usuarios y calificaciones</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1310 719" width="1310" height="719" font-family='Tahoma, "Segoe UI", Arial, sans-serif'>
+<defs><linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcebf8"/><stop offset="1" stop-color="#a9c9e6"/></linearGradient><linearGradient id="idx" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f9"/><stop offset="1" stop-color="#dde3ea"/></linearGradient><filter id="sombra" x="-5%" y="-5%" width="115%" height="115%"><feDropShadow dx="2" dy="2" stdDeviation="1.5" flood-color="#000" flood-opacity="0.18"/></filter></defs>
+<rect width="1310" height="719" fill="#ffffff"/>
+<polyline points="285.0,244.5 250.0,244.5 250.0,225.5 215.0,225.5" fill="none" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="274.0" y1="244.5" x2="285.0" y2="237.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="274.0" y1="244.5" x2="285.0" y2="251.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="270.0" y1="238.5" x2="270.0" y2="250.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="221.0" y1="231.5" x2="221.0" y2="219.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="226.0" y1="231.5" x2="226.0" y2="219.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="475.0,225.5 545.0,225.5" fill="none" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="486.0" y1="225.5" x2="475.0" y2="232.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="486.0" y1="225.5" x2="475.0" y2="218.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<circle cx="491.0" cy="225.5" r="3.8" fill="#fff" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="539.0" y1="219.5" x2="539.0" y2="231.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="534.0" y1="219.5" x2="534.0" y2="231.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="285.0,338.5 250.0,338.5 250.0,319.5 215.0,319.5" fill="none" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="274.0" y1="338.5" x2="285.0" y2="331.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="274.0" y1="338.5" x2="285.0" y2="345.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="270.0" y1="332.5" x2="270.0" y2="344.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="221.0" y1="325.5" x2="221.0" y2="313.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="226.0" y1="325.5" x2="226.0" y2="313.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="475.0,319.5 545.0,319.5" fill="none" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="486.0" y1="319.5" x2="475.0" y2="326.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="486.0" y1="319.5" x2="475.0" y2="312.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<circle cx="491.0" cy="319.5" r="3.8" fill="#fff" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="539.0" y1="313.5" x2="539.0" y2="325.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="534.0" y1="313.5" x2="534.0" y2="325.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="285.0,432.5 250.0,432.5 250.0,413.5 215.0,413.5" fill="none" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="274.0" y1="432.5" x2="285.0" y2="425.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="274.0" y1="432.5" x2="285.0" y2="439.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="270.0" y1="426.5" x2="270.0" y2="438.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="221.0" y1="419.5" x2="221.0" y2="407.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="226.0" y1="419.5" x2="226.0" y2="407.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="475.0,413.5 545.0,413.5" fill="none" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="486.0" y1="413.5" x2="475.0" y2="420.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="486.0" y1="413.5" x2="475.0" y2="406.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<circle cx="491.0" cy="413.5" r="3.8" fill="#fff" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="539.0" y1="407.5" x2="539.0" y2="419.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="534.0" y1="407.5" x2="534.0" y2="419.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="285.0,526.5 250.0,526.5 250.0,507.5 215.0,507.5" fill="none" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="274.0" y1="526.5" x2="285.0" y2="519.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="274.0" y1="526.5" x2="285.0" y2="533.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="270.0" y1="520.5" x2="270.0" y2="532.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="221.0" y1="513.5" x2="221.0" y2="501.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="226.0" y1="513.5" x2="226.0" y2="501.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="475.0,507.5 545.0,507.5" fill="none" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="486.0" y1="507.5" x2="475.0" y2="514.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="486.0" y1="507.5" x2="475.0" y2="500.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<circle cx="491.0" cy="507.5" r="3.8" fill="#fff" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="539.0" y1="501.5" x2="539.0" y2="513.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="534.0" y1="501.5" x2="534.0" y2="513.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="285.0,620.5 250.0,620.5 250.0,601.5 215.0,601.5" fill="none" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="274.0" y1="620.5" x2="285.0" y2="613.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="274.0" y1="620.5" x2="285.0" y2="627.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<circle cx="269.0" cy="620.5" r="3.8" fill="#fff" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="221.0" y1="607.5" x2="221.0" y2="595.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="226.0" y1="607.5" x2="226.0" y2="595.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="475.0,601.5 545.0,601.5" fill="none" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="486.0" y1="601.5" x2="475.0" y2="608.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="486.0" y1="601.5" x2="475.0" y2="594.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<circle cx="491.0" cy="601.5" r="3.8" fill="#fff" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="539.0" y1="595.5" x2="539.0" y2="607.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="534.0" y1="595.5" x2="534.0" y2="607.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="647.5,190.0 647.5,141.0" fill="none" stroke="#4a4a4a" stroke-width="1.3" stroke-dasharray="6,4"/>
+<line x1="647.5" y1="179.0" x2="654.5" y2="190.0" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="647.5" y1="179.0" x2="640.5" y2="190.0" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="653.5" y1="175.0" x2="641.5" y2="175.0" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="641.5" y1="147.0" x2="653.5" y2="147.0" stroke="#4a4a4a" stroke-width="1.3"/>
+<circle cx="647.5" cy="156.0" r="3.8" fill="#fff" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="585.0,615.0 585.0,681.0 127.5,681.0 127.5,649.0" fill="none" stroke="#4a4a4a" stroke-width="1.3" stroke-dasharray="6,4"/>
+<line x1="585.0" y1="626.0" x2="578.0" y2="615.0" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="585.0" y1="626.0" x2="592.0" y2="615.0" stroke="#4a4a4a" stroke-width="1.3"/>
+<circle cx="585.0" cy="631.0" r="3.8" fill="#fff" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="121.5" y1="655.0" x2="133.5" y2="655.0" stroke="#4a4a4a" stroke-width="1.3"/>
+<circle cx="127.5" cy="664.0" r="3.8" fill="#fff" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="820.0,244.5 750.0,244.5" fill="none" stroke="#4a4a4a" stroke-width="1.3" stroke-dasharray="6,4"/>
+<line x1="809.0" y1="244.5" x2="820.0" y2="237.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="809.0" y1="244.5" x2="820.0" y2="251.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<circle cx="804.0" cy="244.5" r="3.8" fill="#fff" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="756.0" y1="250.5" x2="756.0" y2="238.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="761.0" y1="250.5" x2="761.0" y2="238.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="820.0,415.5 750.0,415.5" fill="none" stroke="#4a4a4a" stroke-width="1.3" stroke-dasharray="6,4"/>
+<line x1="809.0" y1="415.5" x2="820.0" y2="408.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="809.0" y1="415.5" x2="820.0" y2="422.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<circle cx="804.0" cy="415.5" r="3.8" fill="#fff" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="756.0" y1="421.5" x2="756.0" y2="409.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="761.0" y1="421.5" x2="761.0" y2="409.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="820.0,548.5 750.0,548.5" fill="none" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="809.0" y1="548.5" x2="820.0" y2="541.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="809.0" y1="548.5" x2="820.0" y2="555.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<circle cx="804.0" cy="548.5" r="3.8" fill="#fff" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="756.0" y1="554.5" x2="756.0" y2="542.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="761.0" y1="554.5" x2="761.0" y2="542.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="1025.0,263.5 1060.0,263.5 1060.0,315.5 1095.0,315.5" fill="none" stroke="#4a4a4a" stroke-width="1.3" stroke-dasharray="6,4"/>
+<line x1="1036.0" y1="263.5" x2="1025.0" y2="270.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="1036.0" y1="263.5" x2="1025.0" y2="256.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<circle cx="1041.0" cy="263.5" r="3.8" fill="#fff" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="1089.0" y1="309.5" x2="1089.0" y2="321.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="1084.0" y1="309.5" x2="1084.0" y2="321.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="1025.0,434.5 1182.5,434.5 1182.5,401.0" fill="none" stroke="#4a4a4a" stroke-width="1.3" stroke-dasharray="6,4"/>
+<line x1="1036.0" y1="434.5" x2="1025.0" y2="441.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="1036.0" y1="434.5" x2="1025.0" y2="427.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<circle cx="1041.0" cy="434.5" r="3.8" fill="#fff" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="1176.5" y1="407.0" x2="1188.5" y2="407.0" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="1176.5" y1="412.0" x2="1188.5" y2="412.0" stroke="#4a4a4a" stroke-width="1.3"/>
+<polyline points="1025.0,567.5 1060.0,567.5 1060.0,567.5 1095.0,567.5" fill="none" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="1036.0" y1="567.5" x2="1025.0" y2="574.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="1036.0" y1="567.5" x2="1025.0" y2="560.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="1040.0" y1="573.5" x2="1040.0" y2="561.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="1089.0" y1="561.5" x2="1089.0" y2="573.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<line x1="1084.0" y1="561.5" x2="1084.0" y2="573.5" stroke="#4a4a4a" stroke-width="1.3"/>
+<g filter="url(#sombra)"><rect x="40" y="190" width="175" height="83" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M40,214 v-21 a3,3 0 0 1 3,-3 h169 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="47" y="197" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M47,200.5 h12 M47,203.8 h12 M51,197 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="65" y="206.5" font-size="13" font-weight="700" fill="#1b1b1b">genero</text>
+<circle cx="51" cy="225.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="51" cy="225.5" r="1.1" fill="#fff"/>
+<path d="M54.2,225.5 h7 M59,225.5 v3 M61.2,225.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="66" y="229.8" font-size="12" fill="#1b1b1b">id</text>
+<polygon points="55,239.7 59.8,244.5 55,249.3 50.2,244.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="66" y="248.8" font-size="12" fill="#1b1b1b">name</text>
+<rect x="40.5" y="256" width="174" height="16.5" fill="url(#idx)"/>
+<line x1="40" y1="256" x2="215" y2="256" stroke="#b7c4d2" stroke-width="1"/>
+<text x="48" y="268" font-size="11" fill="#333">Indexes</text>
+<path d="M201,261 l5,3.5 l-5,3.5 z" fill="#555"/>
+<g filter="url(#sombra)"><rect x="285" y="190" width="190" height="83" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M285,214 v-21 a3,3 0 0 1 3,-3 h184 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="292" y="197" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M292,200.5 h12 M292,203.8 h12 M296,197 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="310" y="206.5" font-size="13" font-weight="700" fill="#1b1b1b">pelicula_genero</text>
+<circle cx="296" cy="225.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="296" cy="225.5" r="1.1" fill="#fff"/>
+<path d="M299.2,225.5 h7 M304,225.5 v3 M306.2,225.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="311" y="229.8" font-size="12" fill="#1b1b1b">pelicula_id</text>
+<circle cx="296" cy="244.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="296" cy="244.5" r="1.1" fill="#fff"/>
+<path d="M299.2,244.5 h7 M304,244.5 v3 M306.2,244.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="311" y="248.8" font-size="12" fill="#1b1b1b">genero_id</text>
+<rect x="285.5" y="256" width="189" height="16.5" fill="url(#idx)"/>
+<line x1="285" y1="256" x2="475" y2="256" stroke="#b7c4d2" stroke-width="1"/>
+<text x="293" y="268" font-size="11" fill="#333">Indexes</text>
+<path d="M461,261 l5,3.5 l-5,3.5 z" fill="#555"/>
+<g filter="url(#sombra)"><rect x="40" y="284" width="175" height="83" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M40,308 v-21 a3,3 0 0 1 3,-3 h169 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="47" y="291" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M47,294.5 h12 M47,297.8 h12 M51,291 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="65" y="300.5" font-size="13" font-weight="700" fill="#1b1b1b">compania</text>
+<circle cx="51" cy="319.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="51" cy="319.5" r="1.1" fill="#fff"/>
+<path d="M54.2,319.5 h7 M59,319.5 v3 M61.2,319.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="66" y="323.8" font-size="12" fill="#1b1b1b">id</text>
+<polygon points="55,333.7 59.8,338.5 55,343.3 50.2,338.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="66" y="342.8" font-size="12" fill="#1b1b1b">name</text>
+<rect x="40.5" y="350" width="174" height="16.5" fill="url(#idx)"/>
+<line x1="40" y1="350" x2="215" y2="350" stroke="#b7c4d2" stroke-width="1"/>
+<text x="48" y="362" font-size="11" fill="#333">Indexes</text>
+<path d="M201,355 l5,3.5 l-5,3.5 z" fill="#555"/>
+<g filter="url(#sombra)"><rect x="285" y="284" width="190" height="83" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M285,308 v-21 a3,3 0 0 1 3,-3 h184 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="292" y="291" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M292,294.5 h12 M292,297.8 h12 M296,291 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="310" y="300.5" font-size="13" font-weight="700" fill="#1b1b1b">pelicula_compania</text>
+<circle cx="296" cy="319.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="296" cy="319.5" r="1.1" fill="#fff"/>
+<path d="M299.2,319.5 h7 M304,319.5 v3 M306.2,319.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="311" y="323.8" font-size="12" fill="#1b1b1b">pelicula_id</text>
+<circle cx="296" cy="338.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="296" cy="338.5" r="1.1" fill="#fff"/>
+<path d="M299.2,338.5 h7 M304,338.5 v3 M306.2,338.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="311" y="342.8" font-size="12" fill="#1b1b1b">compania_id</text>
+<rect x="285.5" y="350" width="189" height="16.5" fill="url(#idx)"/>
+<line x1="285" y1="350" x2="475" y2="350" stroke="#b7c4d2" stroke-width="1"/>
+<text x="293" y="362" font-size="11" fill="#333">Indexes</text>
+<path d="M461,355 l5,3.5 l-5,3.5 z" fill="#555"/>
+<g filter="url(#sombra)"><rect x="40" y="378" width="175" height="83" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M40,402 v-21 a3,3 0 0 1 3,-3 h169 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="47" y="385" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M47,388.5 h12 M47,391.8 h12 M51,385 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="65" y="394.5" font-size="13" font-weight="700" fill="#1b1b1b">pais</text>
+<circle cx="51" cy="413.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="51" cy="413.5" r="1.1" fill="#fff"/>
+<path d="M54.2,413.5 h7 M59,413.5 v3 M61.2,413.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="66" y="417.8" font-size="12" fill="#1b1b1b">iso_3166_1</text>
+<polygon points="55,427.7 59.8,432.5 55,437.3 50.2,432.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="66" y="436.8" font-size="12" fill="#1b1b1b">name</text>
+<rect x="40.5" y="444" width="174" height="16.5" fill="url(#idx)"/>
+<line x1="40" y1="444" x2="215" y2="444" stroke="#b7c4d2" stroke-width="1"/>
+<text x="48" y="456" font-size="11" fill="#333">Indexes</text>
+<path d="M201,449 l5,3.5 l-5,3.5 z" fill="#555"/>
+<g filter="url(#sombra)"><rect x="285" y="378" width="190" height="83" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M285,402 v-21 a3,3 0 0 1 3,-3 h184 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="292" y="385" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M292,388.5 h12 M292,391.8 h12 M296,385 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="310" y="394.5" font-size="13" font-weight="700" fill="#1b1b1b">pelicula_pais</text>
+<circle cx="296" cy="413.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="296" cy="413.5" r="1.1" fill="#fff"/>
+<path d="M299.2,413.5 h7 M304,413.5 v3 M306.2,413.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="311" y="417.8" font-size="12" fill="#1b1b1b">pelicula_id</text>
+<circle cx="296" cy="432.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="296" cy="432.5" r="1.1" fill="#fff"/>
+<path d="M299.2,432.5 h7 M304,432.5 v3 M306.2,432.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="311" y="436.8" font-size="12" fill="#1b1b1b">iso_3166_1</text>
+<rect x="285.5" y="444" width="189" height="16.5" fill="url(#idx)"/>
+<line x1="285" y1="444" x2="475" y2="444" stroke="#b7c4d2" stroke-width="1"/>
+<text x="293" y="456" font-size="11" fill="#333">Indexes</text>
+<path d="M461,449 l5,3.5 l-5,3.5 z" fill="#555"/>
+<g filter="url(#sombra)"><rect x="40" y="472" width="175" height="83" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M40,496 v-21 a3,3 0 0 1 3,-3 h169 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="47" y="479" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M47,482.5 h12 M47,485.8 h12 M51,479 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="65" y="488.5" font-size="13" font-weight="700" fill="#1b1b1b">palabra_clave</text>
+<circle cx="51" cy="507.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="51" cy="507.5" r="1.1" fill="#fff"/>
+<path d="M54.2,507.5 h7 M59,507.5 v3 M61.2,507.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="66" y="511.8" font-size="12" fill="#1b1b1b">id</text>
+<polygon points="55,521.7 59.8,526.5 55,531.3 50.2,526.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="66" y="530.8" font-size="12" fill="#1b1b1b">name</text>
+<rect x="40.5" y="538" width="174" height="16.5" fill="url(#idx)"/>
+<line x1="40" y1="538" x2="215" y2="538" stroke="#b7c4d2" stroke-width="1"/>
+<text x="48" y="550" font-size="11" fill="#333">Indexes</text>
+<path d="M201,543 l5,3.5 l-5,3.5 z" fill="#555"/>
+<g filter="url(#sombra)"><rect x="285" y="472" width="190" height="83" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M285,496 v-21 a3,3 0 0 1 3,-3 h184 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="292" y="479" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M292,482.5 h12 M292,485.8 h12 M296,479 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="310" y="488.5" font-size="13" font-weight="700" fill="#1b1b1b">pelicula_palabra_clave</text>
+<circle cx="296" cy="507.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="296" cy="507.5" r="1.1" fill="#fff"/>
+<path d="M299.2,507.5 h7 M304,507.5 v3 M306.2,507.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="311" y="511.8" font-size="12" fill="#1b1b1b">pelicula_id</text>
+<circle cx="296" cy="526.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="296" cy="526.5" r="1.1" fill="#fff"/>
+<path d="M299.2,526.5 h7 M304,526.5 v3 M306.2,526.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="311" y="530.8" font-size="12" fill="#1b1b1b">palabra_clave_id</text>
+<rect x="285.5" y="538" width="189" height="16.5" fill="url(#idx)"/>
+<line x1="285" y1="538" x2="475" y2="538" stroke="#b7c4d2" stroke-width="1"/>
+<text x="293" y="550" font-size="11" fill="#333">Indexes</text>
+<path d="M461,543 l5,3.5 l-5,3.5 z" fill="#555"/>
+<g filter="url(#sombra)"><rect x="40" y="566" width="175" height="83" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M40,590 v-21 a3,3 0 0 1 3,-3 h169 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="47" y="573" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M47,576.5 h12 M47,579.8 h12 M51,573 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="65" y="582.5" font-size="13" font-weight="700" fill="#1b1b1b">idioma</text>
+<circle cx="51" cy="601.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="51" cy="601.5" r="1.1" fill="#fff"/>
+<path d="M54.2,601.5 h7 M59,601.5 v3 M61.2,601.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="66" y="605.8" font-size="12" fill="#1b1b1b">iso_639_1</text>
+<polygon points="55,615.7 59.8,620.5 55,625.3 50.2,620.5" fill="#ffffff" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="66" y="624.8" font-size="12" fill="#1b1b1b">name</text>
+<rect x="40.5" y="632" width="174" height="16.5" fill="url(#idx)"/>
+<line x1="40" y1="632" x2="215" y2="632" stroke="#b7c4d2" stroke-width="1"/>
+<text x="48" y="644" font-size="11" fill="#333">Indexes</text>
+<path d="M201,637 l5,3.5 l-5,3.5 z" fill="#555"/>
+<g filter="url(#sombra)"><rect x="285" y="566" width="190" height="83" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M285,590 v-21 a3,3 0 0 1 3,-3 h184 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="292" y="573" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M292,576.5 h12 M292,579.8 h12 M296,573 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="310" y="582.5" font-size="13" font-weight="700" fill="#1b1b1b">pelicula_idioma</text>
+<circle cx="296" cy="601.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="296" cy="601.5" r="1.1" fill="#fff"/>
+<path d="M299.2,601.5 h7 M304,601.5 v3 M306.2,601.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="311" y="605.8" font-size="12" fill="#1b1b1b">pelicula_id</text>
+<circle cx="296" cy="620.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="296" cy="620.5" r="1.1" fill="#fff"/>
+<path d="M299.2,620.5 h7 M304,620.5 v3 M306.2,620.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="311" y="624.8" font-size="12" fill="#1b1b1b">iso_639_1</text>
+<rect x="285.5" y="632" width="189" height="16.5" fill="url(#idx)"/>
+<line x1="285" y1="632" x2="475" y2="632" stroke="#b7c4d2" stroke-width="1"/>
+<text x="293" y="644" font-size="11" fill="#333">Indexes</text>
+<path d="M461,637 l5,3.5 l-5,3.5 z" fill="#555"/>
+<g filter="url(#sombra)"><rect x="545" y="20" width="205" height="121" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M545,44 v-21 a3,3 0 0 1 3,-3 h199 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="552" y="27" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M552,30.5 h12 M552,33.8 h12 M556,27 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="570" y="36.5" font-size="13" font-weight="700" fill="#1b1b1b">coleccion</text>
+<circle cx="556" cy="55.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="556" cy="55.5" r="1.1" fill="#fff"/>
+<path d="M559.2,55.5 h7 M564,55.5 v3 M566.2,55.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="571" y="59.8" font-size="12" fill="#1b1b1b">id</text>
+<polygon points="560,69.7 564.8,74.5 560,79.3 555.2,74.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="78.8" font-size="12" fill="#1b1b1b">name</text>
+<polygon points="560,88.7 564.8,93.5 560,98.3 555.2,93.5" fill="#ffffff" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="97.8" font-size="12" fill="#1b1b1b">poster_path</text>
+<polygon points="560,107.7 564.8,112.5 560,117.3 555.2,112.5" fill="#ffffff" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="116.8" font-size="12" fill="#1b1b1b">backdrop_path</text>
+<rect x="545.5" y="124" width="204" height="16.5" fill="url(#idx)"/>
+<line x1="545" y1="124" x2="750" y2="124" stroke="#b7c4d2" stroke-width="1"/>
+<text x="553" y="136" font-size="11" fill="#333">Indexes</text>
+<path d="M736,129 l5,3.5 l-5,3.5 z" fill="#555"/>
+<g filter="url(#sombra)"><rect x="545" y="190" width="205" height="425" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M545,214 v-21 a3,3 0 0 1 3,-3 h199 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="552" y="197" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M552,200.5 h12 M552,203.8 h12 M556,197 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="570" y="206.5" font-size="13" font-weight="700" fill="#1b1b1b">pelicula</text>
+<circle cx="556" cy="225.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="556" cy="225.5" r="1.1" fill="#fff"/>
+<path d="M559.2,225.5 h7 M564,225.5 v3 M566.2,225.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="571" y="229.8" font-size="12" fill="#1b1b1b">id</text>
+<polygon points="560,239.7 564.8,244.5 560,249.3 555.2,244.5" fill="#ffffff" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="248.8" font-size="12" fill="#1b1b1b">imdb_id</text>
+<polygon points="560,258.7 564.8,263.5 560,268.3 555.2,263.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="267.8" font-size="12" fill="#1b1b1b">title</text>
+<polygon points="560,277.7 564.8,282.5 560,287.3 555.2,282.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="286.8" font-size="12" fill="#1b1b1b">original_title</text>
+<polygon points="560,296.7 564.8,301.5 560,306.3 555.2,301.5" fill="#ffffff" stroke="#d9534f" stroke-width="1.2"/>
+<text x="571" y="305.8" font-size="12" fill="#1b1b1b">original_language</text>
+<polygon points="560,315.7 564.8,320.5 560,325.3 555.2,320.5" fill="#ffffff" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="324.8" font-size="12" fill="#1b1b1b">overview</text>
+<polygon points="560,334.7 564.8,339.5 560,344.3 555.2,339.5" fill="#ffffff" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="343.8" font-size="12" fill="#1b1b1b">tagline</text>
+<polygon points="560,353.7 564.8,358.5 560,363.3 555.2,358.5" fill="#ffffff" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="362.8" font-size="12" fill="#1b1b1b">homepage</text>
+<polygon points="560,372.7 564.8,377.5 560,382.3 555.2,377.5" fill="#ffffff" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="381.8" font-size="12" fill="#1b1b1b">poster_path</text>
+<polygon points="560,391.7 564.8,396.5 560,401.3 555.2,396.5" fill="#ffffff" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="400.8" font-size="12" fill="#1b1b1b">release_date</text>
+<polygon points="560,410.7 564.8,415.5 560,420.3 555.2,415.5" fill="#ffffff" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="419.8" font-size="12" fill="#1b1b1b">runtime</text>
+<polygon points="560,429.7 564.8,434.5 560,439.3 555.2,434.5" fill="#ffffff" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="438.8" font-size="12" fill="#1b1b1b">budget</text>
+<polygon points="560,448.7 564.8,453.5 560,458.3 555.2,453.5" fill="#ffffff" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="457.8" font-size="12" fill="#1b1b1b">revenue</text>
+<polygon points="560,467.7 564.8,472.5 560,477.3 555.2,472.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="476.8" font-size="12" fill="#1b1b1b">popularity</text>
+<polygon points="560,486.7 564.8,491.5 560,496.3 555.2,491.5" fill="#ffffff" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="495.8" font-size="12" fill="#1b1b1b">vote_average</text>
+<polygon points="560,505.7 564.8,510.5 560,515.3 555.2,510.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="514.8" font-size="12" fill="#1b1b1b">vote_count</text>
+<polygon points="560,524.7 564.8,529.5 560,534.3 555.2,529.5" fill="#ffffff" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="533.8" font-size="12" fill="#1b1b1b">status</text>
+<polygon points="560,543.7 564.8,548.5 560,553.3 555.2,548.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="552.8" font-size="12" fill="#1b1b1b">adult</text>
+<polygon points="560,562.7 564.8,567.5 560,572.3 555.2,567.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="571" y="571.8" font-size="12" fill="#1b1b1b">video</text>
+<polygon points="560,581.7 564.8,586.5 560,591.3 555.2,586.5" fill="#ffffff" stroke="#d9534f" stroke-width="1.2"/>
+<text x="571" y="590.8" font-size="12" fill="#1b1b1b">coleccion_id</text>
+<rect x="545.5" y="598" width="204" height="16.5" fill="url(#idx)"/>
+<line x1="545" y1="598" x2="750" y2="598" stroke="#b7c4d2" stroke-width="1"/>
+<text x="553" y="610" font-size="11" fill="#333">Indexes</text>
+<path d="M736,603 l5,3.5 l-5,3.5 z" fill="#555"/>
+<g filter="url(#sombra)"><rect x="820" y="190" width="205" height="159" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M820,214 v-21 a3,3 0 0 1 3,-3 h199 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="827" y="197" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M827,200.5 h12 M827,203.8 h12 M831,197 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="845" y="206.5" font-size="13" font-weight="700" fill="#1b1b1b">actuacion</text>
+<circle cx="831" cy="225.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="831" cy="225.5" r="1.1" fill="#fff"/>
+<path d="M834.2,225.5 h7 M839,225.5 v3 M841.2,225.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="846" y="229.8" font-size="12" fill="#1b1b1b">credit_id</text>
+<polygon points="835,239.7 839.8,244.5 835,249.3 830.2,244.5" fill="#d9534f" stroke="#d9534f" stroke-width="1.2"/>
+<text x="846" y="248.8" font-size="12" fill="#1b1b1b">pelicula_id</text>
+<polygon points="835,258.7 839.8,263.5 835,268.3 830.2,263.5" fill="#d9534f" stroke="#d9534f" stroke-width="1.2"/>
+<text x="846" y="267.8" font-size="12" fill="#1b1b1b">persona_id</text>
+<polygon points="835,277.7 839.8,282.5 835,287.3 830.2,282.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="846" y="286.8" font-size="12" fill="#1b1b1b">cast_id</text>
+<polygon points="835,296.7 839.8,301.5 835,306.3 830.2,301.5" fill="#ffffff" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="846" y="305.8" font-size="12" fill="#1b1b1b">character_name</text>
+<polygon points="835,315.7 839.8,320.5 835,325.3 830.2,320.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="846" y="324.8" font-size="12" fill="#1b1b1b">cast_order</text>
+<rect x="820.5" y="332" width="204" height="16.5" fill="url(#idx)"/>
+<line x1="820" y1="332" x2="1025" y2="332" stroke="#b7c4d2" stroke-width="1"/>
+<text x="828" y="344" font-size="11" fill="#333">Indexes</text>
+<path d="M1011,337 l5,3.5 l-5,3.5 z" fill="#555"/>
+<g filter="url(#sombra)"><rect x="820" y="361" width="205" height="140" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M820,385 v-21 a3,3 0 0 1 3,-3 h199 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="827" y="368" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M827,371.5 h12 M827,374.8 h12 M831,368 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="845" y="377.5" font-size="13" font-weight="700" fill="#1b1b1b">trabajo</text>
+<circle cx="831" cy="396.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="831" cy="396.5" r="1.1" fill="#fff"/>
+<path d="M834.2,396.5 h7 M839,396.5 v3 M841.2,396.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="846" y="400.8" font-size="12" fill="#1b1b1b">credit_id</text>
+<polygon points="835,410.7 839.8,415.5 835,420.3 830.2,415.5" fill="#d9534f" stroke="#d9534f" stroke-width="1.2"/>
+<text x="846" y="419.8" font-size="12" fill="#1b1b1b">pelicula_id</text>
+<polygon points="835,429.7 839.8,434.5 835,439.3 830.2,434.5" fill="#d9534f" stroke="#d9534f" stroke-width="1.2"/>
+<text x="846" y="438.8" font-size="12" fill="#1b1b1b">persona_id</text>
+<polygon points="835,448.7 839.8,453.5 835,458.3 830.2,453.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="846" y="457.8" font-size="12" fill="#1b1b1b">department</text>
+<polygon points="835,467.7 839.8,472.5 835,477.3 830.2,472.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="846" y="476.8" font-size="12" fill="#1b1b1b">job</text>
+<rect x="820.5" y="484" width="204" height="16.5" fill="url(#idx)"/>
+<line x1="820" y1="484" x2="1025" y2="484" stroke="#b7c4d2" stroke-width="1"/>
+<text x="828" y="496" font-size="11" fill="#333">Indexes</text>
+<path d="M1011,489 l5,3.5 l-5,3.5 z" fill="#555"/>
+<g filter="url(#sombra)"><rect x="820" y="513" width="205" height="121" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M820,537 v-21 a3,3 0 0 1 3,-3 h199 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="827" y="520" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M827,523.5 h12 M827,526.8 h12 M831,520 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="845" y="529.5" font-size="13" font-weight="700" fill="#1b1b1b">calificacion</text>
+<circle cx="831" cy="548.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="831" cy="548.5" r="1.1" fill="#fff"/>
+<path d="M834.2,548.5 h7 M839,548.5 v3 M841.2,548.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="846" y="552.8" font-size="12" fill="#1b1b1b">pelicula_id</text>
+<circle cx="831" cy="567.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="831" cy="567.5" r="1.1" fill="#fff"/>
+<path d="M834.2,567.5 h7 M839,567.5 v3 M841.2,567.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="846" y="571.8" font-size="12" fill="#1b1b1b">user_id</text>
+<polygon points="835,581.7 839.8,586.5 835,591.3 830.2,586.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="846" y="590.8" font-size="12" fill="#1b1b1b">rating</text>
+<polygon points="835,600.7 839.8,605.5 835,610.3 830.2,605.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="846" y="609.8" font-size="12" fill="#1b1b1b">timestamp</text>
+<rect x="820.5" y="617" width="204" height="16.5" fill="url(#idx)"/>
+<line x1="820" y1="617" x2="1025" y2="617" stroke="#b7c4d2" stroke-width="1"/>
+<text x="828" y="629" font-size="11" fill="#333">Indexes</text>
+<path d="M1011,622 l5,3.5 l-5,3.5 z" fill="#555"/>
+<g filter="url(#sombra)"><rect x="1095" y="280" width="175" height="121" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M1095,304 v-21 a3,3 0 0 1 3,-3 h169 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="1102" y="287" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M1102,290.5 h12 M1102,293.8 h12 M1106,287 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="1120" y="296.5" font-size="13" font-weight="700" fill="#1b1b1b">persona</text>
+<circle cx="1106" cy="315.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="1106" cy="315.5" r="1.1" fill="#fff"/>
+<path d="M1109.2,315.5 h7 M1114,315.5 v3 M1116.2,315.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="1121" y="319.8" font-size="12" fill="#1b1b1b">id</text>
+<polygon points="1110,329.7 1114.8,334.5 1110,339.3 1105.2,334.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="1121" y="338.8" font-size="12" fill="#1b1b1b">name</text>
+<polygon points="1110,348.7 1114.8,353.5 1110,358.3 1105.2,353.5" fill="#3f86d1" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="1121" y="357.8" font-size="12" fill="#1b1b1b">gender</text>
+<polygon points="1110,367.7 1114.8,372.5 1110,377.3 1105.2,372.5" fill="#ffffff" stroke="#3f86d1" stroke-width="1.2"/>
+<text x="1121" y="376.8" font-size="12" fill="#1b1b1b">profile_path</text>
+<rect x="1095.5" y="384" width="174" height="16.5" fill="url(#idx)"/>
+<line x1="1095" y1="384" x2="1270" y2="384" stroke="#b7c4d2" stroke-width="1"/>
+<text x="1103" y="396" font-size="11" fill="#333">Indexes</text>
+<path d="M1256,389 l5,3.5 l-5,3.5 z" fill="#555"/>
+<g filter="url(#sombra)"><rect x="1095" y="532" width="175" height="64" rx="3" fill="#ffffff" stroke="#6f8fae" stroke-width="1"/></g>
+<path d="M1095,556 v-21 a3,3 0 0 1 3,-3 h169 a3,3 0 0 1 3,3 v21 z" fill="url(#cab)" stroke="#6f8fae" stroke-width="1"/>
+<rect x="1102" y="539" width="12" height="10" fill="#fff" stroke="#4d7096" stroke-width="1"/><path d="M1102,542.5 h12 M1102,545.8 h12 M1106,539 v10" stroke="#4d7096" stroke-width="0.8"/>
+<text x="1120" y="548.5" font-size="13" font-weight="700" fill="#1b1b1b">usuario</text>
+<circle cx="1106" cy="567.5" r="3.4" fill="#f2c94c" stroke="#a07a12" stroke-width="1"/>
+<circle cx="1106" cy="567.5" r="1.1" fill="#fff"/>
+<path d="M1109.2,567.5 h7 M1114,567.5 v3 M1116.2,567.5 v2.2" stroke="#a07a12" stroke-width="1.6" fill="none"/>
+<text x="1121" y="571.8" font-size="12" fill="#1b1b1b">user_id</text>
+<rect x="1095.5" y="579" width="174" height="16.5" fill="url(#idx)"/>
+<line x1="1095" y1="579" x2="1270" y2="579" stroke="#b7c4d2" stroke-width="1"/>
+<text x="1103" y="591" font-size="11" fill="#333">Indexes</text>
+<path d="M1256,584 l5,3.5 l-5,3.5 z" fill="#555"/>
 </svg>

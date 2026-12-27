@@ -52,7 +52,11 @@ En esta rama el proyecto llega hasta la base de datos: el programa limpia el dat
 | Script de la base (MySQL 8.4) | [sql/01_crear_base.sql](sql/01_crear_base.sql): 17 tablas, 18 claves foráneas, 12 `CHECK` y 19 índices además de las claves primarias |
 | CSV limpios | 17 archivos, 5 601 964 filas (5 151 634 son calificaciones) |
 | Carga en MySQL | las 17 tablas cuadran: filas del CSV = filas insertadas = filas en la base ([sql/README.md](sql/README.md)) |
-| Comprobaciones automáticas | 29 + 21 + 57 correctas (`PruebasLimpieza`, `PruebasExportacion` y `PruebasReglas`) |
+| Script SQL de carga (PFR-05) | `GenerarScriptSql` escribe 5 611 `INSERT` de 1 000 filas; MySQL lo ejecuta sin errores en 136 s |
+| Análisis descriptivo (PFR-04) | `AnalizarDatos`: estadísticas de 6 columnas antes y después de la limpieza, frecuencias y atípicos |
+| Consultas (BD-11 y PFR-06) | 10 consultas SQL en [sql/03_consultas.sql](sql/03_consultas.sql) y 7 desde Scala con doobie (`ExplotarDatos`) |
+| Prueba NoSQL (BD-11) | `PruebaNoSql` guarda las 3 402 películas como documentos en MongoDB y hace 2 consultas y 1 agregación |
+| Comprobaciones automáticas | 29 + 22 + 57 + 14 correctas (`PruebasLimpieza`, `PruebasExportacion`, `PruebasReglas` y `PruebasAnalisis`) |
 
 ## 2. Integrantes
 
@@ -77,12 +81,14 @@ proyecto-integrador-pfr_bd/
 │   ├── modelo_logico/         # BD-07 a BD-09: modelo lógico (.drawio editable, imagen, dependencias,
 │   │                          #   normalización, diccionario de datos e índices)
 │   ├── Informe_Avance1_Practicum_1_1.docx # Informe del Practicum
+│   ├── Informe_Avance1_Practicum_1_1.pdf  # El mismo informe en PDF
 │   └── img/                   # Capturas de la documentación
 ├── project/
 │   └── build.properties       # Versión de sbt
 ├── sql/
 │   ├── 01_crear_base.sql      # DDL: crea peliculas_db (17 tablas, claves, CHECK e índices)
 │   ├── 02_verificar_carga.sql # Consultas de verificación después de la carga (BD-10)
+│   ├── 03_consultas.sql       # Las 10 consultas de explotación (BD-11)
 │   └── README.md              # Cómo crear, cargar y verificar la base; resultados de la carga
 ├── src/main/resources/
 │   ├── application.conf       # Datos de la conexión a MySQL (sin la clave)
@@ -91,14 +97,20 @@ proyecto-integrador-pfr_bd/
 │   ├── models/                # case class: Pelicula, PeliculaCruda, Genero, Persona, Actuacion... y resultados
 │   ├── utils/                 # Reglas del Avance 1: Validaciones y LimpiezaJson (circe)
 │   ├── lectura/               # LectorCsv (kantan.csv) y ConversorPelicula (fila del CSV -> Pelicula)
-│   ├── exportacion/           # ExportadorCsv: un CSV por tabla del modelo lógico
-│   ├── basedatos/             # Conexion (pool HikariCP con doobie) y CargaBaseDatos (carga por lotes)
+│   ├── exportacion/           # ExportadorCsv (un CSV por tabla) y GeneradorSql (script de carga, PFR-05)
+│   ├── basedatos/             # Conexion (pool HikariCP con doobie), CargaBaseDatos y ConsultasPeliculas (PFR-06)
+│   ├── analisis/              # Estadisticas y AnalisisDescriptivo (PFR-04)
+│   ├── nosql/                 # PruebaMongo: prueba de concepto en MongoDB (BD-11)
 │   ├── controllers/           # LimpiezaController, ExportacionController y PeliculaController (Avance 1)
 │   ├── views/                 # ConsolaView: resumen, tabla de motivos, exportación y carga
 │   ├── pruebas/               # PruebasLimpieza, PruebasExportacion, PruebasReglas, ReporteColeccion y DatosPrueba
 │   ├── Main.scala             # Lee, limpia y muestra el resumen de ejecución
 │   ├── ExportarCsv.scala      # Limpia y escribe los CSV de data/salida/
-│   └── CargarBaseDatos.scala  # Carga los CSV en MySQL
+│   ├── CargarBaseDatos.scala  # Carga los CSV en MySQL con el pool de conexiones
+│   ├── GenerarScriptSql.scala # Escribe data/salida/carga_peliculas.sql (PFR-05)
+│   ├── AnalizarDatos.scala    # Análisis descriptivo, crudo frente a depurado (PFR-04)
+│   ├── ExplotarDatos.scala    # Consultas a MySQL desde Scala (PFR-06)
+│   └── PruebaNoSql.scala      # Pasa las películas a MongoDB y las consulta (BD-11)
 ├── .gitignore                 # Excluye el dataset completo, data/salida/, credenciales y archivos de compilación
 ├── build.sbt
 └── README.md
@@ -140,10 +152,30 @@ flowchart LR
 
 **Antes de ejecutar:** el dataset completo `pi_movies_complete.csv` (~472 MB) **no se sube al repositorio** (está en `.gitignore`). Hay que copiarlo en `data/pi_movies_complete.csv`. En el repositorio solo está `data/muestra.csv`.
 
+**Para la base de datos:** MySQL 8.4 encendido y el archivo `src/main/resources/credenciales.conf` (copia de `credenciales.ejemplo.conf` con el usuario y la clave de MySQL; no se sube a GitHub). Para la prueba NoSQL, MongoDB en el puerto 27017.
+
+**Forma fácil: ejecutar `Main`.** En IntelliJ se abre `src/main/scala/Main.scala` y se pulsa Run (o `sbt run` en una consola). Aparece este menú:
+
+```text
+  1. Ejecutar todo en orden (pasos 2 a 9, unos 5 minutos)
+  2. Leer y limpiar el dataset (PFR-03)
+  3. Análisis descriptivo, crudo frente a depurado (PFR-04)
+  4. Exportar los datos limpios a CSV, uno por tabla
+  5. Generar el script SQL de carga (PFR-05)
+  6. Crear la base peliculas_db en MySQL (BD-09)
+  7. Cargar los CSV en MySQL con el pool de conexiones (BD-10)
+  8. Consultas desde Scala (PFR-06)
+  9. Prueba de concepto en MongoDB (BD-11)
+ 10. Pruebas del programa
+  0. Salir
+```
+
+La opción 1 hace todo: limpia, analiza, exporta los CSV, genera el script SQL, crea la base (si ya existe la borra y la crea vacía, por eso pregunta antes), la carga, ejecuta las consultas y la prueba en MongoDB. Si un paso falla, se detiene y muestra cuál fue. Con `sbt "run data/muestra.csv"` el menú usa otro dataset.
+
+**Cada parte por separado** (lo mismo que el menú, con sbt):
+
 ```bash
 sbt compile                               # compilar
-sbt run                                   # Avance 2: lee, limpia y muestra el resumen de data/pi_movies_complete.csv
-sbt "run data/muestra.csv"                # lo mismo con otro archivo (por ejemplo data/pi_movies_small.csv)
 sbt "runMain pruebas.PruebasLimpieza"     # pruebas del Avance 2 (lectura, conversión y resumen)
 sbt "runMain pruebas.PruebasReglas"       # pruebas de cada regla del Avance 1
 sbt "runMain pruebas.ReporteColeccion"    # reporte del Avance 1 sobre la colección de prueba
@@ -152,14 +184,22 @@ sbt "runMain pruebas.ReporteColeccion"    # reporte del Avance 1 sobre la colecc
 **Proyecto completo** (MySQL 8.4; el paso a paso con capturas del resultado está en [sql/README.md](sql/README.md)):
 
 ```bash
-mysql -u root -p -e "source sql/01_crear_base.sql"   # 1. crea la base peliculas_db vacía (o abrir el script en Workbench)
+sbt "runMain CrearBaseDatos"               # 1. crea la base peliculas_db vacía con sql/01_crear_base.sql
+#                                               (o: mysql -u root -p -e "source sql/01_crear_base.sql", o Workbench)
 sbt "runMain ExportarCsv"                  # 2. limpia y escribe los 17 CSV en data/salida/
 #                                            3. copiar src/main/resources/credenciales.ejemplo.conf como credenciales.conf
 #                                               y poner el usuario y la clave de MySQL
 sbt "runMain CargarBaseDatos"              # 4. carga los CSV con el pool de conexiones
 mysql -u root -p --table -e "source sql/02_verificar_carga.sql"  # 5. verifica conteos e integridad
 sbt "runMain pruebas.PruebasExportacion"   # pruebas de las columnas JSON nuevas y de los CSV
+sbt "runMain GenerarScriptSql"             # PFR-05: script SQL de carga en data/salida/carga_peliculas.sql
+sbt "runMain AnalizarDatos"                # PFR-04: análisis descriptivo
+sbt "runMain ExplotarDatos"                # PFR-06: consultas desde Scala (con la base cargada)
+sbt "runMain PruebaNoSql"                  # BD-11: prueba en MongoDB (servidor local en el puerto 27017)
+sbt "runMain pruebas.PruebasAnalisis"      # pruebas de la estadística y del texto del script SQL
 ```
+
+El script SQL generado es otra forma de cargar la base: `mysql -u root -p < data/salida/carga_peliculas.sql` (en PowerShell, `cmd /c "mysql -u root -p < data\salida\carga_peliculas.sql"`).
 
 En IntelliJ: **File → Open →** seleccionar `build.sbt` **→ Open as Project** (proyecto sbt).
 
