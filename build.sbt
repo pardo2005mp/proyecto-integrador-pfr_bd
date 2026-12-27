@@ -17,7 +17,9 @@ lazy val root = (project in file("."))
       // Lee la configuración de la conexión (src/main/resources/application.conf)
       "com.typesafe" % "config" % "1.4.10",
       // HikariCP escribe sus mensajes con slf4j; sin esto avisa que no hay dónde escribirlos
-      "org.slf4j" % "slf4j-simple" % "2.0.20"
+      "org.slf4j" % "slf4j-simple" % "2.0.20",
+      // Driver oficial de MongoDB para la prueba de concepto NoSQL (BD-11)
+      "org.mongodb" % "mongodb-driver-sync" % "5.17.0"
     ),
     // Fuentes en UTF-8 (títulos e idiomas con tildes, cirílico, chino...) y avisos útiles del compilador.
     scalacOptions ++= Seq("-encoding", "UTF-8", "-deprecation", "-feature", "-unchecked"),

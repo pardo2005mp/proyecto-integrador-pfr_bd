@@ -11,3 +11,6 @@ final case class ResumenExportacion(carpeta: String, tablas: List[TablaExportada
 // Una tabla cargada en MySQL: filas del CSV, filas que se insertaron y filas que hay en la base al final
 final case class TablaCargada(tabla: String, filasCsv: Int, insertadas: Int, enBase: Long, segundos: Double):
   def cuadra: Boolean = filasCsv == insertadas && insertadas.toLong == enBase
+
+// PFR-05: una tabla dentro del script SQL generado (sentencias INSERT y filas)
+final case class TablaScript(tabla: String, inserts: Int, filas: Int)

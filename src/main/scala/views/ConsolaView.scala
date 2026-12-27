@@ -1,6 +1,10 @@
 package views
 
+import analisis.AnalisisDescriptivo
 import models.{
+  AnalisisDatos,
+  CalificacionesPorAnio,
+  CreditoReparto,
   Descarte,
   DetalleRegistro,
   Destino,
@@ -9,19 +13,72 @@ import models.{
   PeliculaLimpia,
   ResultadoLimpieza,
   ResultadoRegla,
+  PasoDml,
+  PeliculaValorada,
+  ResultadoNoSql,
+  ResumenColeccion,
   ResumenEjecucion,
   ResumenExportacion,
   ResumenValidacion,
-  TablaCargada
+  TablaCargada,
+  TablaScript
 }
 
-// Única parte del programa principal que imprime en consola (las pruebas imprimen su propio reporte)
+// Única parte del programa principal que imprime en consola y lee el teclado (las pruebas imprimen su propio reporte)
 object ConsolaView:
 
   private val separador = "-" * 86
   private val separadorAncho = "-" * 112
   // Máximo de filas rotas o descartes que se listan uno por uno (el resto se avisa)
   private val maximoDetalle = 20
+
+  // ---------- Menú principal (Main) ----------
+
+  def mostrarMenu(ruta: String, opciones: List[(String, String)]): Unit =
+    (List("", "PROYECTO INTEGRADOR PFR + FBD: BASE DE DATOS DE PELÍCULAS", s"Dataset: $ruta", separador) ++
+      opciones.map((numero, texto) => f"$numero%3s. $texto") ++
+      List(f"${"0"}%3s. Salir", separador)).foreach(println)
+
+  // None cuando ya no hay entrada (por ejemplo, si se cierra la consola)
+  def leerOpcion(): Option[String] =
+    Option(scala.io.StdIn.readLine("Opción: ")).map(_.trim)
+
+  def confirmar(pregunta: String): Boolean =
+    Option(scala.io.StdIn.readLine(s"$pregunta (s/n): ")).exists(_.trim.toLowerCase.startsWith("s"))
+
+  def mostrarPaso(numero: String, texto: String): Unit =
+    List("", "=" * 86, s"PASO $numero: $texto", "=" * 86).foreach(println)
+
+  // Resumen de la opción "todo": None es un paso que no llegó a ejecutarse
+  def mostrarResumenPasos(pasos: List[(String, String, Option[Boolean])]): Unit =
+    val filas = pasos.map { (numero, texto, estado) =>
+      val resultado = estado match
+        case Some(true)  => "bien"
+        case Some(false) => "con error"
+        case None        => "no se ejecutó"
+      f"$numero%3s. $texto%-66s $resultado"
+    }
+    (List("", "RESUMEN", separador) ++ filas ++ List(separador)).foreach(println)
+
+  def mostrarAviso(mensaje: String): Unit =
+    println(mensaje)
+
+  def mostrarLineas(lineas: List[String]): Unit =
+    lineas.foreach(println)
+
+  // Muestra el resultado o el error y avisa si salió bien (Main lo usa para seguir o detenerse)
+  def mostrarResultado[A](resultado: Either[String, A])(mostrar: A => Unit): Boolean =
+    resultado match
+      case Right(valor) =>
+        mostrar(valor)
+        true
+      case Left(error) =>
+        mostrarError(error)
+        false
+
+  def mostrarBaseCreada(script: String, sentencias: Int, tablas: List[String], faltan: List[String]): Unit =
+    (List(s"Se ejecutaron las $sentencias sentencias de $script", s"La base peliculas_db quedó vacía con ${tablas.size} tablas: ${tablas.mkString(", ")}") ++
+      (if faltan.isEmpty then Nil else List(s"Faltan tablas que necesita la carga: ${faltan.mkString(", ")}"))).foreach(println)
 
   // ---------- Avance 2: limpieza del dataset completo ----------
 
@@ -160,6 +217,99 @@ object ConsolaView:
       if malas.isEmpty then s"Las ${tablas.size} tablas cuadran: filas del CSV = insertadas = filas en la base"
       else s"No cuadran: ${malas.mkString(", ")}"
     ).foreach(println)
+
+  // ---------- PFR-05: script SQL de carga ----------
+
+  def mostrarScriptSql(archivo: String, lote: Int, tablas: List[TablaScript]): Unit =
+    val encabezado = List(
+      s"SCRIPT SQL DE CARGA: $archivo",
+      s"($lote filas por INSERT, todo en una transacción, en el orden de las claves foráneas)",
+      separador,
+      f"${"Orden"}%5s | ${"Tabla"}%-24s | ${"INSERT"}%8s | ${"Filas"}%10s",
+      separador
+    )
+    val filas = tablas.zipWithIndex.map((tabla, indice) =>
+      f"${indice + 1}%5d | ${tabla.tabla}%-24s | ${tabla.inserts}%8d | ${tabla.filas}%10d"
+    )
+    val total = f"${""}%5s | ${"Total"}%-24s | ${tablas.map(_.inserts).sum}%8d | ${tablas.map(_.filas.toLong).sum}%10d"
+    (encabezado ++ filas ++ List(separador, total)).foreach(println)
+
+  // ---------- PFR-04: análisis descriptivo ----------
+
+  def mostrarAnalisis(analisis: AnalisisDatos): Unit =
+    formatearAnalisis(analisis).foreach(println)
+
+  def formatearAnalisis(analisis: AnalisisDatos): List[String] =
+    val numero = AnalisisDescriptivo.formato
+    val numericas = analisis.numericas.map { fila =>
+      val r = fila.resumen
+      f"${fila.columna}%-13s | ${fila.datos}%-9s | ${r.conteo}%6d | ${numero(r.minimo)}%10s | ${numero(r.maximo)}%13s | " +
+        f"${numero(r.media)}%13s | ${numero(r.mediana)}%12s | ${numero(r.desviacion)}%13s"
+    }
+    val categoricas = analisis.categoricas.map(fila =>
+      f"${fila.columna}%-18s | ${fila.valor}%-16s | ${fila.frecuencia}%10d | ${fila.porcentaje}%9.1f %%"
+    )
+    val atipicos = analisis.atipicos.map { fila =>
+      val rango = s"[${numero(fila.limiteInferior)}, ${numero(fila.limiteSuperior)}]"
+      f"${fila.columna}%-13s | $rango%-24s | ${fila.cantidad}%9d | ${fila.ejemplo}"
+    }
+    List(
+      "ESTADÍSTICAS DE COLUMNAS NUMÉRICAS",
+      "crudos = las 3 480 filas completas del CSV (con duplicados y ceros); depurados = las 3 402 películas limpias",
+      separadorAncho,
+      f"${"Columna"}%-13s | ${"Datos"}%-9s | ${"Conteo"}%6s | ${"Mín."}%10s | ${"Máx."}%13s | ${"Media"}%13s | ${"Mediana"}%12s | ${"Desv. est."}%13s",
+      separadorAncho
+    ) ++ numericas ++ List(separadorAncho, "", "FRECUENCIAS DE COLUMNAS CATEGÓRICAS", separador,
+      f"${"Columna"}%-18s | ${"Valor"}%-16s | ${"Frecuencia"}%10s | ${"Porcentaje"}%11s", separador) ++
+      categoricas ++ List(separador, "", "VALORES ATÍPICOS EN LOS DATOS DEPURADOS (fuera de Q1 - 1,5·RIC y Q3 + 1,5·RIC)",
+      separadorAncho, f"${"Columna"}%-13s | ${"Rango normal"}%-24s | ${"Atípicos"}%9s | Caso más extremo", separadorAncho) ++
+      atipicos :+ separadorAncho
+
+  // ---------- PFR-06: consultas desde Scala ----------
+
+  def formatearExplotacion(
+      valoradas: Either[String, List[PeliculaValorada]],
+      reparto: Either[String, List[CreditoReparto]],
+      porAnio: Either[String, List[CalificacionesPorAnio]],
+      sagas: Either[String, List[ResumenColeccion]],
+      dml: Either[String, List[PasoDml]]
+  ): List[String] =
+    // Si una consulta falla, se muestra el error y las demás siguen
+    def seccion[A](titulo: String, resultado: Either[String, List[A]], encabezado: String)(fila: A => String): List[String] =
+      List("", titulo, separador) ++ resultado.fold(error => List(s"  ERROR: $error"), filas => encabezado :: filas.map(fila))
+    List("CONSULTAS A peliculas_db DESDE SCALA (doobie + pool HikariCP)") ++
+      seccion("1. SELECT con filtro y orden: mejor nota de TMDB (al menos 1000 votos) -> PeliculaValorada", valoradas,
+        f"  ${"id"}%6s | ${"Título"}%-40s | ${"Año"}%4s | ${"Nota"}%4s | ${"Votos"}%6s") { p =>
+        f"  ${p.id}%6d | ${p.titulo.take(40)}%-40s | ${p.anio.fold("-")(_.toString)}%4s | ${p.nota}%4s | ${p.votos}%6d"
+      } ++
+      seccion("2. JOIN: reparto principal de The Dark Knight -> CreditoReparto", reparto,
+        f"  ${"Orden"}%5s | ${"Actor"}%-24s | Personaje") { c =>
+        f"  ${c.orden}%5d | ${c.actor}%-24s | ${c.personaje.getOrElse("(sin nombre)")}"
+      } ++
+      seccion("3. Agregación: calificaciones de los usuarios por año -> CalificacionesPorAnio", porAnio,
+        f"  ${"Año"}%4s | ${"Calificaciones"}%14s | ${"Promedio"}%8s") { a =>
+        f"  ${a.anio}%4d | ${a.calificaciones}%14d | ${a.notaPromedio}%8s"
+      } ++
+      seccion("4. JOIN + GROUP BY + HAVING: sagas con al menos 5 películas -> ResumenColeccion", sagas,
+        f"  ${"Colección"}%-42s | ${"Películas"}%9s | ${"Nota"}%5s | Primer estreno") { s =>
+        f"  ${s.coleccion}%-42s | ${s.peliculas}%9d | ${s.notaPromedio.fold("-")(_.toString)}%5s | ${s.estreno.fold("-")(_.toString)}"
+      } ++
+      seccion("5-7. INSERT, UPDATE y DELETE en una transacción (la base queda como estaba) -> PasoDml", dml,
+        f"  ${"Sentencia"}%-58s | ${"Filas"}%5s | Calificación después") { paso =>
+        val estado = paso.estado.fold("-")(c => s"película ${c.peliculaId}, usuario ${c.userId}, rating ${c.rating}")
+        f"  ${paso.sentencia.take(58)}%-58s | ${paso.filasAfectadas}%5d | $estado"
+      }
+
+  // ---------- BD-11: prueba NoSQL en MongoDB ----------
+
+  def mostrarNoSql(base: String, resultado: ResultadoNoSql): Unit =
+    val operaciones = resultado.operaciones.flatMap { operacion =>
+      List("", s"OPERACIÓN ${operacion.numero}: ${operacion.tipo.toUpperCase}", separador) ++
+        operacion.sentencia.split("\n").map(linea => s"> $linea").toList ++ ("Resultado:" :: operacion.resultado.map("  " + _))
+    }
+    (List(s"PRUEBA DE CONCEPTO NoSQL: MongoDB, base $base, colección peliculas", separador,
+      "Documento de ejemplo (db.peliculas.findOne({ _id: 155 })):") ++ resultado.ejemplo.split("\n").toList ++ operaciones)
+      .foreach(println)
 
   // ---------- Avance 1: reglas sobre la colección de prueba ----------
 

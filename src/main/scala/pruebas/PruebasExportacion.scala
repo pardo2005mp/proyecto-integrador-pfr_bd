@@ -1,7 +1,7 @@
 package pruebas
 
 import controllers.LimpiezaController
-import exportacion.ExportadorCsv
+import exportacion.{ExportadorCsv, GeneradorSql}
 import java.io.File
 import java.nio.file.Files
 import kantan.csv.*
@@ -188,6 +188,12 @@ object PruebasExportacion:
         "data/muestra.csv: filas de calificacion = las que dice el resumen, y usuario = usuarios distintos",
         resumen.map(r => r.tablas.filter(t => Set("calificacion", "usuario")(t.tabla)).map(_.filas)),
         Right(List(calificaciones.map(_(1)).distinct.size, calificaciones.size)) // columna 1 = user_id
+      ),
+      igual(
+        "generar",
+        "script SQL desde los CSV de data/muestra.csv: filas por tabla = filas de los CSV",
+        GeneradorSql.generar(carpeta.getPath, File(carpeta, "carga.sql").getPath).map(_.map(t => (t.tabla, t.filas))),
+        resumen.map(_.tablas.map(t => (t.tabla, t.filas)))
       ),
       cumple(
         "exportar",

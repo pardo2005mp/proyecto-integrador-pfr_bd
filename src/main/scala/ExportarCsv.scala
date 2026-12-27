@@ -10,8 +10,10 @@ object ExportarCsv:
   private val carpetaPorDefecto = "data/salida"
 
   def main(args: Array[String]): Unit =
-    val ruta = args.lift(0).getOrElse(rutaPorDefecto)
-    val carpeta = args.lift(1).getOrElse(carpetaPorDefecto)
-    ExportacionController.exportar(ruta, carpeta) match
-      case Right((limpieza, exportacion)) => ConsolaView.mostrarExportacion(limpieza, exportacion)
-      case Left(error)                    => ConsolaView.mostrarError(error)
+    ejecutar(args.lift(0).getOrElse(rutaPorDefecto), args.lift(1).getOrElse(carpetaPorDefecto))
+
+  // Devuelve true si terminó bien (Main lo usa para seguir con el siguiente paso)
+  def ejecutar(ruta: String = rutaPorDefecto, carpeta: String = carpetaPorDefecto): Boolean =
+    ConsolaView.mostrarResultado(ExportacionController.exportar(ruta, carpeta)) { (limpieza, exportacion) =>
+      ConsolaView.mostrarExportacion(limpieza, exportacion)
+    }
