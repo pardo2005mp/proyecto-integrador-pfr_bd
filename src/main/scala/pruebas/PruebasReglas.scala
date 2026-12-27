@@ -166,7 +166,8 @@ object PruebasReglas:
       "validarColeccion",
       s"${describir(dumbAndDumberTo.belongsToCollection)} [id 100042]",
       LimpiezaJson.validarColeccion(dumbAndDumberTo.belongsToCollection),
-      Right(Some(Coleccion(96665, "Dumb and Dumber Collection")))
+      // Proyecto completo: Coleccion también guarda las rutas de las imágenes
+      Right(Some(Coleccion(96665, "Dumb and Dumber Collection", Some("/fdB86tl7SKIBWZzm0CbrYjOdE1K.jpg"), Some("/saUnj5K6buVafDfLfTozDH2eqdC.jpg"))))
     ),
     cumple(
       "validarColeccion",

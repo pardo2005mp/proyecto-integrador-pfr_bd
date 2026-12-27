@@ -9,6 +9,16 @@ lazy val root = (project in file("."))
     // kantan.csv: lectura del CSV (avance 2). Solo existe para Scala 2.12 y 2.13,
     // así que desde Scala 3 se usa la versión de 2.13.
     libraryDependencies += ("com.nrinaudo" %% "kantan.csv" % "0.8.0").cross(CrossVersion.for3Use2_13),
+    // Base de datos: doobie para el SQL desde Scala y HikariCP para el pool de conexiones a MySQL
+    libraryDependencies ++= Seq(
+      "org.tpolecat" %% "doobie-core" % "1.0.0-RC12",
+      "org.tpolecat" %% "doobie-hikari" % "1.0.0-RC12",
+      "com.mysql" % "mysql-connector-j" % "9.7.0",
+      // Lee la configuración de la conexión (src/main/resources/application.conf)
+      "com.typesafe" % "config" % "1.4.10",
+      // HikariCP escribe sus mensajes con slf4j; sin esto avisa que no hay dónde escribirlos
+      "org.slf4j" % "slf4j-simple" % "2.0.20"
+    ),
     // Fuentes en UTF-8 (títulos e idiomas con tildes, cirílico, chino...) y avisos útiles del compilador.
     scalacOptions ++= Seq("-encoding", "UTF-8", "-deprecation", "-feature", "-unchecked"),
     // Hay varios puntos de entrada (Main y los de pruebas/); `sbt run` ejecuta Main.

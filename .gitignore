@@ -19,6 +19,11 @@ project/metals.sbt
 .scala-build/
 .vscode/
 
+# CSV limpios que genera el programa (se vuelven a generar con sbt "runMain exportacion.ExportarCsv")
+data/salida/
+
 # Variables de entorno y credenciales
 .env
 .env.*
+# Clave de la base de datos (cada uno tiene la suya; ver application.conf)
+src/main/resources/credenciales.conf

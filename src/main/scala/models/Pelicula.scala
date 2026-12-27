@@ -4,7 +4,8 @@ import java.time.LocalDate
 
 // Película ya limpia, cada columna con su tipo.
 // Option = el dato puede faltar (en la base de datos será NULL).
-// No lleva ratings, cast ni crew: en este avance no se procesan.
+// Proyecto completo: se agregaron compañías, palabras clave, reparto y equipo técnico
+// (con Nil por defecto). ratings va aparte porque pesa demasiado (ver ExportadorCsv).
 final case class Pelicula(
     id: Int,
     imdbId: Option[String],
@@ -28,5 +29,9 @@ final case class Pelicula(
     genres: List[Genero],
     spokenLanguages: List[Idioma],
     productionCountries: List[Pais],
-    belongsToCollection: Option[Coleccion]
+    belongsToCollection: Option[Coleccion],
+    productionCompanies: List[Compania] = Nil,
+    keywords: List[PalabraClave] = Nil,
+    cast: List[Actuacion] = Nil,
+    crew: List[Trabajo] = Nil
 )

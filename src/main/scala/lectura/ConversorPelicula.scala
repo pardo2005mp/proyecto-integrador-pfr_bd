@@ -1,7 +1,9 @@
 package lectura
 
-import models.{Correccion, Descarte, Pelicula, PeliculaCruda, PeliculaLimpia}
+import models.{Actuacion, Coleccion, Compania, Correccion, Descarte, Genero, Idioma, Pais, PalabraClave, Pelicula}
+import models.{PeliculaCruda, PeliculaLimpia, Trabajo}
 import utils.{LimpiezaJson, Validaciones}
+import utils.LimpiezaJson.given
 
 // Arma una Pelicula a partir de una fila cruda, usando las reglas del avance 1.
 //   Left(Descarte)         -> la fila no sirve (id inválido o sin título)
@@ -20,10 +22,15 @@ object ConversorPelicula:
   val motivoEstadoCortado = "status cortado -> se completa"
   val motivoEstadoInvalido = "status vacío o desconocido -> NULL"
   val motivoImdb = "imdb_id vacío o sin formato -> NULL"
-  val motivoGeneros = "genres cortado o mal formado -> lista vacía"
-  val motivoIdiomas = "spoken_languages cortado o mal formado -> lista vacía"
-  val motivoPaises = "production_countries cortado o mal formado -> lista vacía"
-  val motivoColeccion = "belongs_to_collection cortado -> sin colección"
+  // Proyecto completo: en una lista cortada ya no se pierde todo, se quedan los elementos completos
+  val motivoGeneros = "genres cortado o mal formado -> se quedan los elementos completos"
+  val motivoIdiomas = "spoken_languages cortado o mal formado -> se quedan los elementos completos"
+  val motivoPaises = "production_countries cortado o mal formado -> se quedan los elementos completos"
+  val motivoColeccion = "belongs_to_collection cortado -> se quedan los campos completos"
+  val motivoCompanias = "production_companies cortado o mal formado -> se quedan los elementos completos"
+  val motivoPalabrasClave = "keywords cortado o mal formado -> se quedan los elementos completos"
+  val motivoReparto = "cast cortado o mal formado -> se quedan los elementos completos"
+  val motivoEquipo = "crew cortado o mal formado -> se quedan los elementos completos"
 
   // (regla, motivo) en el orden de la tabla
   val motivosDescarte: List[(String, String)] =
@@ -41,7 +48,11 @@ object ConversorPelicula:
     "validarGeneros" -> motivoGeneros,
     "validarIdiomas" -> motivoIdiomas,
     "validarPaises" -> motivoPaises,
-    "validarColeccion" -> motivoColeccion
+    "validarColeccion" -> motivoColeccion,
+    "validarCompanias" -> motivoCompanias,
+    "validarPalabrasClave" -> motivoPalabrasClave,
+    "validarReparto" -> motivoReparto,
+    "validarEquipo" -> motivoEquipo
   )
 
   // Resultado de limpiar una columna: el valor que queda y, si hubo que corregir, el porqué
@@ -74,11 +85,22 @@ object ConversorPelicula:
       cruda.voteAverage
     )
     val estado = limpiarEstado(cruda.status)
-    val generos = conLista("validarGeneros", motivoGeneros, LimpiezaJson.validarGeneros, cruda.genres)
-    val idiomas = conLista("validarIdiomas", motivoIdiomas, LimpiezaJson.validarIdiomas, cruda.spokenLanguages)
-    val paises = conLista("validarPaises", motivoPaises, LimpiezaJson.validarPaises, cruda.productionCountries)
-    val coleccion =
-      conEither("validarColeccion", motivoColeccion, LimpiezaJson.validarColeccion, cruda.belongsToCollection)
+    val generos = conLista("validarGeneros", motivoGeneros, LimpiezaJson.validarGeneros, LimpiezaJson.recuperarLista[Genero], cruda.genres)
+    val idiomas =
+      conLista("validarIdiomas", motivoIdiomas, LimpiezaJson.validarIdiomas, LimpiezaJson.recuperarLista[Idioma], cruda.spokenLanguages)
+    val paises =
+      conLista("validarPaises", motivoPaises, LimpiezaJson.validarPaises, LimpiezaJson.recuperarLista[Pais], cruda.productionCountries)
+    val coleccion = limpiarColeccion(cruda.belongsToCollection)
+    // Proyecto completo: las otras cuatro columnas JSON
+    val companias = conLista(
+      "validarCompanias", motivoCompanias, LimpiezaJson.validarCompanias, LimpiezaJson.recuperarLista[Compania], cruda.productionCompanies
+    )
+    val palabrasClave = conLista(
+      "validarPalabrasClave", motivoPalabrasClave, LimpiezaJson.validarPalabrasClave, LimpiezaJson.recuperarLista[PalabraClave],
+      cruda.keywords
+    )
+    val reparto = conLista("validarReparto", motivoReparto, LimpiezaJson.validarReparto, LimpiezaJson.recuperarLista[Actuacion], cruda.cast)
+    val equipo = conLista("validarEquipo", motivoEquipo, LimpiezaJson.validarEquipo, LimpiezaJson.recuperarLista[Trabajo], cruda.crew)
 
     val pelicula = Pelicula(
       id = id,
@@ -103,10 +125,17 @@ object ConversorPelicula:
       genres = generos.valor,
       spokenLanguages = idiomas.valor,
       productionCountries = paises.valor,
-      belongsToCollection = coleccion.valor.flatten
+      belongsToCollection = coleccion.valor,
+      productionCompanies = companias.valor,
+      keywords = palabrasClave.valor,
+      cast = reparto.valor,
+      crew = equipo.valor
     )
     // flatMap se queda solo con las columnas que sí se corrigieron
-    val campos = List(budget, revenue, duracion, imdbId, fecha, calificacion, estado, generos, idiomas, paises, coleccion)
+    val campos = List(
+      budget, revenue, duracion, imdbId, fecha, calificacion, estado, generos, idiomas, paises, coleccion,
+      companias, palabrasClave, reparto, equipo
+    )
     PeliculaLimpia(pelicula, campos.flatMap(_.correccion))
 
   // Regla con Option (ej. limpiarBudget): None = dato faltante, queda NULL y se anota
@@ -119,10 +148,29 @@ object ConversorPelicula:
     val resultado = aplicar(texto)
     Campo(resultado.toOption, resultado.left.toOption.map(detalle => Correccion(regla, motivo, detalle)))
 
-  // Listas JSON: si vienen cortadas quedan vacías (la película no se descarta)
-  private def conLista[A](regla: String, motivo: String, aplicar: String => Either[String, List[A]], texto: String): Campo[List[A]] =
-    val resultado = aplicar(texto)
-    Campo(resultado.getOrElse(Nil), resultado.left.toOption.map(detalle => Correccion(regla, motivo, detalle)))
+  // Listas JSON: si vienen cortadas se quedan los elementos completos (la película no se descarta).
+  // recuperar solo se llama cuando la lista no se pudo leer entera.
+  private def conLista[A](
+      regla: String,
+      motivo: String,
+      aplicar: String => Either[String, List[A]],
+      recuperar: String => List[A],
+      texto: String
+  ): Campo[List[A]] =
+    aplicar(texto) match
+      case Right(lista) => Campo(lista, None)
+      case Left(detalle) =>
+        val recuperados = recuperar(texto)
+        Campo(recuperados, Some(Correccion(regla, motivo, s"$detalle; se recuperaron ${recuperados.size} elementos completos")))
+
+  // belongs_to_collection cortado: se recuperan id, name y los campos que alcanzaron a estar completos
+  private def limpiarColeccion(texto: String): Campo[Option[Coleccion]] =
+    LimpiezaJson.validarColeccion(texto) match
+      case Right(coleccion) => Campo(coleccion, None)
+      case Left(detalle) =>
+        val recuperada = LimpiezaJson.recuperarColeccion(texto)
+        val resultado = recuperada.fold("no se pudo recuperar")(coleccion => s"se recuperó la colección ${coleccion.id}")
+        Campo(recuperada, Some(Correccion("validarColeccion", motivoColeccion, s"$detalle; $resultado")))
 
   // status: si venía cortado ("Post Pro") se completa; si está vacío o no se reconoce queda NULL
   private def limpiarEstado(texto: String): Campo[Option[String]] =
@@ -132,9 +180,10 @@ object ConversorPelicula:
         Campo(Some(estado), Some(Correccion("normalizarEstado", motivoEstadoCortado, s"'${texto.trim}' -> '$estado'")))
       case Left(detalle) => Campo(None, Some(Correccion("normalizarEstado", motivoEstadoInvalido, detalle)))
 
-  // Columnas de texto sin regla: solo se quita el relleno; vacío -> None
+  // Columnas de texto sin regla: solo se quita el relleno; vacío -> None.
+  // Proyecto completo: limpiarTexto también quita el espacio duro (2 overview terminan con uno)
   private def textoOpcional(texto: String): Option[String] =
-    Option(texto).map(_.trim).filter(_.nonEmpty)
+    Option(texto).map(LimpiezaJson.limpiarTexto).filter(_.nonEmpty)
 
   // adult y video vienen como "True" / "False"
   private def esVerdadero(texto: String): Boolean =

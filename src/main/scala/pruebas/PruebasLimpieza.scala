@@ -27,7 +27,9 @@ object PruebasLimpieza:
 
   // Fila 1838 del dataset (id 161). belongs_to_collection trae "Ocean's Collection" con apóstrofo:
   // si se cambiara ' por " sin más, ese JSON se rompería.
-  private val oceansEleven = PeliculaCruda(
+  // Proyecto completo: keywords, cast y crew van recortados a sus primeros elementos (en el dataset son
+  // mucho más largos). También la usa PruebasExportacion.
+  val oceansEleven = PeliculaCruda(
     id = "161".padTo(100, ' '),
     imdbId = "tt0240772",
     title = "Ocean's Eleven".padTo(72, ' '),
@@ -47,7 +49,19 @@ object PruebasLimpieza:
     popularity = "12.114932".padTo(100, ' '),
     adult = "False",
     video = "False",
-    productionCountries = "[{'iso_3166_1': 'US', 'name': 'United States of America'}]"
+    productionCountries = "[{'iso_3166_1': 'US', 'name': 'United States of America'}]",
+    productionCompanies = "[{'name': 'Village Roadshow Pictures', 'id': 79}, {'name': 'Section Eight', 'id': 129}, " +
+      "{'name': 'NPV Entertainment', 'id': 172}, {'name': 'Jerry Weintraub Productions', 'id': 2596}, " +
+      "{'name': 'Warner Bros.', 'id': 6194}, {'name': 'WV Films II', 'id': 24939}]",
+    keywords = "[{'id': 378, 'name': 'prison'}, {'id': 3430, 'name': 'pickpocket'}, {'id': 3688, 'name': 'strip club'}]",
+    cast = "[{'cast_id': 11, 'character': 'Danny Ocean', 'credit_id': '52fe4220c3a36847f8006167', 'gender': 2, " +
+      "'id': 1461, 'name': 'George Clooney', 'order': 0, 'profile_path': '/esyiULfB7kSrhgzBkLamjsTTKEg.jpg'}, " +
+      "{'cast_id': 12, 'character': 'Rusty Ryan', 'credit_id': '52fe4220c3a36847f800616b', 'gender': 2, " +
+      "'id': 287, 'name': 'Brad Pitt', 'order': 1, 'profile_path': '/ejYIW1enUcGJ9GS3Bs34mtONwWS.jpg'}]",
+    crew = "[{'credit_id': '52fe4220c3a36847f800615d', 'department': 'Production', 'gender': 1, 'id': 495, " +
+      "'job': 'Casting', 'name': 'Debra Zane', 'profile_path': None}, {'credit_id': '566feaa1925141500100c317', " +
+      "'department': 'Production', 'gender': 1, 'id': 494, 'job': 'Casting Associate', 'name': 'Terri Taylor', " +
+      "'profile_path': None}]"
   )
 
   // production_countries del id 168742 (fila 2080): "Lao People's Democratic Republic" va entre comillas dobles
@@ -135,7 +149,14 @@ object PruebasLimpieza:
         "convertir",
         "Ocean's Eleven [id 161] (título, fecha, colección, correcciones)",
         ocean.map(limpia => (limpia.pelicula.title, limpia.pelicula.releaseDate, limpia.pelicula.belongsToCollection, limpia.correcciones)),
-        Right(("Ocean's Eleven", Some(LocalDate.of(2001, 12, 7)), Some(Coleccion(304, "Ocean's Collection")), Nil))
+        Right(
+          (
+            "Ocean's Eleven",
+            Some(LocalDate.of(2001, 12, 7)),
+            Some(Coleccion(304, "Ocean's Collection", Some("/rMWeMGBftk6IxNW5mJVH8ZXAvuq.jpg"), Some("/vxmFb03PyjycekffLqXqFibbCzx.jpg"))),
+            Nil
+          )
+        )
       ),
       igual(
         "convertir",
@@ -182,9 +203,16 @@ object PruebasLimpieza:
       ),
       igual(
         "convertir",
-        "Nazis at the Center of the Earth [id 100089] genres cortado (géneros y correcciones)",
+        "Nazis at the Center of the Earth [id 100089] genres cortado: se quedan los 5 géneros completos (y correcciones)",
         nazis.map(_.map(limpia => (limpia.pelicula.genres, limpia.correcciones.map(_.regla)))),
-        Some(Right((Nil, List("limpiarBudget", "limpiarRevenue", "validarGeneros"))))
+        Some(
+          Right(
+            (
+              List(Genero(12, "Adventure"), Genero(27, "Horror"), Genero(28, "Action"), Genero(53, "Thriller"), Genero(878, "Science Fiction")),
+              List("limpiarBudget", "limpiarRevenue", "validarGeneros")
+            )
+          )
+        )
       ),
       igual(
         "convertir",
@@ -215,13 +243,13 @@ object PruebasLimpieza:
         "limpiar",
         "data/muestra.csv (leídos, rotas, duplicados, válidos, corregidos, descartados)",
         muestra.map(r => (r.resumen.leidos, r.resumen.filasRotas, r.resumen.duplicados, r.resumen.validos, r.resumen.corregidos, r.resumen.descartados)),
-        Right((19, 0, 1, 3, 15, 0))
+        Right((19, 0, 1, 1, 17, 0))
       ),
       igual(
         "limpiar",
         "data/muestra.csv: ids que quedan sin ninguna corrección",
         muestra.map(_.peliculas.filterNot(_.fueCorregida).map(_.pelicula.id)),
-        Right(List(100, 100042, 155))
+        Right(List(100))
       ),
       cumple("cuadra", "data/muestra.csv: leídos = válidos finales + descartados + rotas + duplicados", muestra.map(_.resumen))(
         _.exists(_.cuadra)
@@ -258,9 +286,9 @@ object PruebasLimpieza:
       ),
       igual(
         "tabla de motivos",
-        "data/muestra.csv: tiene las 16 filas del catálogo y ninguna de más",
+        "data/muestra.csv: tiene las 20 filas del catálogo y ninguna de más",
         muestra.map(_.motivos.size),
-        Right(16)
+        Right(20)
       ),
       igual(
         "tabla de motivos",
@@ -279,7 +307,8 @@ object PruebasLimpieza:
             "validarImdbId" -> 1,
             "validarGeneros" -> 2,
             "validarIdiomas" -> 2,
-            "validarColeccion" -> 2
+            "validarColeccion" -> 2,
+            "validarReparto" -> 2
           )
         )
       )

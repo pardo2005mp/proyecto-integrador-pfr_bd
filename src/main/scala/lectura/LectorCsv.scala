@@ -76,6 +76,25 @@ object LectorCsv:
 
     def aLectura: LecturaCsv = LecturaCsv(leidas, completas.reverse, rotas.reverse)
 
+  // Proyecto completo: recorre otra vez el archivo y le pasa a `paso` cada fila de 28 columnas,
+  // como una función nombre de columna -> celda. Las filas rotas se saltan (ya se contaron al limpiar).
+  // Lo usa ExportadorCsv para ratings, que no se guarda en memoria.
+  def recorrerFilas[B](ruta: String, inicial: B)(paso: (B, String => String) => B): Either[String, B] =
+    Try(Using.resource(File(ruta).asCsvReader[List[String]](configuracion)) { lector =>
+      lector.foldLeft(Right(inicial): Either[String, B]) {
+        case (Left(error), _) => Left(error)
+        case (Right(estado), Right(celdas)) =>
+          if esFilaCompleta(celdas) then
+            val fila = celdas.toVector
+            Right(paso(estado, nombre => fila(posicion(nombre))))
+          else Right(estado)
+        case (Right(_), Left(error)) => Left(s"la lectura se cortó (${error.getMessage})")
+      }
+    }).toEither.left
+      .map(_.getMessage)
+      .flatten
+      .left.map(detalle => s"No se pudo leer '$ruta': $detalle")
+
   private def describirError(leidas: Int, error: ReadError): String =
     if leidas == 0 then s"no se pudo abrir o leer (${error.getMessage})"
     else s"la lectura se cortó después de la fila $leidas (${error.getMessage})"
@@ -89,7 +108,8 @@ object LectorCsv:
     s"$columnasTexto, " + id.map(numero => s"id $numero").getOrElse(s"empieza con '$inicio'")
 
   // Se guardan las columnas que necesita Pelicula.
-  // ratings, cast, crew, keywords y production_companies se dejan de lado fila por fila.
+  // Proyecto completo: ahora también production_companies, keywords, cast y crew.
+  // ratings se deja de lado fila por fila (pesa mucho); ExportadorCsv lo lee aparte.
   private def aPeliculaCruda(celdas: List[String]): PeliculaCruda =
     val fila = celdas.toVector
     val celda = (nombre: String) => fila(posicion(nombre))
@@ -116,5 +136,9 @@ object LectorCsv:
       popularity = celda("popularity"),
       adult = celda("adult"),
       video = celda("video"),
-      productionCountries = celda("production_countries")
+      productionCountries = celda("production_countries"),
+      productionCompanies = celda("production_companies"),
+      keywords = celda("keywords"),
+      cast = celda("cast"),
+      crew = celda("crew")
     )

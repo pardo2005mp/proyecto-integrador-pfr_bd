@@ -10,7 +10,9 @@ import models.{
   ResultadoLimpieza,
   ResultadoRegla,
   ResumenEjecucion,
-  ResumenValidacion
+  ResumenExportacion,
+  ResumenValidacion,
+  TablaCargada
 }
 
 // Única parte del programa principal que imprime en consola (las pruebas imprimen su propio reporte)
@@ -53,19 +55,23 @@ object ConsolaView:
 
   // Una sección por destino (filas rotas, duplicados, descartados, corregidos)
   def formatearMotivos(motivos: List[Motivo]): List[String] =
+    // Proyecto completo: la columna Motivo se ajusta al motivo más largo (mínimo 58 como antes)
+    val ancho = (58 :: motivos.map(_.motivo.length)).max
+    val linea = "-" * (separadorAncho.length + ancho - 58)
     val encabezado = List(
       "MOTIVOS DE DESCARTE O CORRECCIÓN",
-      separadorAncho,
-      f"${"Motivo"}%-60s | ${"Registros"}%9s | ${"Regla aplicada"}%-24s | Ejemplo",
-      separadorAncho
+      linea,
+      "Motivo".padTo(ancho + 2, ' ') + f" | ${"Registros"}%9s | ${"Regla aplicada"}%-24s | Ejemplo",
+      linea
     )
     val secciones = Destino.values.toList.flatMap { destino =>
-      destino.titulo :: motivos.filter(_.destino == destino).map(formatearMotivo)
+      destino.titulo :: motivos.filter(_.destino == destino).map(motivo => formatearMotivo(motivo, ancho))
     }
-    encabezado ++ secciones :+ separadorAncho
+    encabezado ++ secciones :+ linea
 
-  private def formatearMotivo(motivo: Motivo): String =
-    f"  ${motivo.motivo}%-58s | ${motivo.registros}%9d | ${motivo.regla}%-24s | ${motivo.ejemplo.getOrElse("-")}"
+  private def formatearMotivo(motivo: Motivo, ancho: Int): String =
+    s"  ${motivo.motivo.padTo(ancho, ' ')}" +
+      f" | ${motivo.registros}%9d | ${motivo.regla}%-24s | ${motivo.ejemplo.getOrElse("-")}"
 
   // Cada fila rota con su detalle ("fila N" no cuenta el encabezado)
   private def formatearRotas(rotas: List[FilaRota]): List[String] =
@@ -109,6 +115,51 @@ object ConsolaView:
   // None se muestra como NULL, que es como quedará en la base de datos
   private def texto[A](valor: Option[A]): String =
     valor.map(_.toString).getOrElse("NULL")
+
+  // ---------- Proyecto completo: CSV limpios y carga en MySQL ----------
+
+  def mostrarExportacion(limpieza: ResultadoLimpieza, exportacion: ResumenExportacion): Unit =
+    formatearExportacion(limpieza, exportacion).foreach(println)
+
+  // Resumen y motivos de la limpieza (como en el avance 2) y después los archivos escritos
+  def formatearExportacion(limpieza: ResultadoLimpieza, exportacion: ResumenExportacion): List[String] =
+    val total = exportacion.tablas.map(_.filas.toLong).sum
+    formatearResumenEjecucion(limpieza.resumen) ++ List("") ++ formatearMotivos(limpieza.motivos) ++ List("") ++
+      List(
+        s"CSV LIMPIOS EN ${exportacion.carpeta}/ (uno por tabla, en el orden de carga)",
+        separador,
+        f"${"Tabla"}%-24s | ${"Archivo"}%-28s | ${"Filas"}%10s",
+        separador
+      ) ++
+      exportacion.tablas.map(tabla => f"${tabla.tabla}%-24s | ${tabla.archivo}%-28s | ${tabla.filas}%10d") ++
+      List(separador, f"${"Total"}%-24s | ${""}%-28s | $total%10d", "", "NOTAS") ++
+      exportacion.notas.map(nota => s"  - $nota")
+
+  // La carga avisa tabla por tabla (calificacion tarda más), así se ve que avanza
+  def mostrarInicioCarga(carpeta: String): Unit =
+    List(
+      s"CARGA EN MYSQL desde $carpeta/ (una tabla tras otra, por lotes, sin hilos)",
+      separador,
+      f"${"Tabla"}%-24s | ${"Filas CSV"}%10s | ${"Insertadas"}%10s | ${"En la base"}%10s | ${"Tiempo"}%8s | Comprobación",
+      separador
+    ).foreach(println)
+
+  def mostrarTablaCargada(tabla: TablaCargada): Unit =
+    println(formatearTablaCargada(tabla))
+
+  def formatearTablaCargada(tabla: TablaCargada): String =
+    val comprobacion = if tabla.cuadra then "cuadra" else "NO CUADRA"
+    f"${tabla.tabla}%-24s | ${tabla.filasCsv}%10d | ${tabla.insertadas}%10d | ${tabla.enBase}%10d | ${tabla.segundos}%6.1f s | $comprobacion"
+
+  def mostrarFinCarga(tablas: List[TablaCargada]): Unit =
+    val malas = tablas.filterNot(_.cuadra).map(_.tabla)
+    List(
+      separador,
+      f"${"Total"}%-24s | ${tablas.map(_.filasCsv.toLong).sum}%10d | ${tablas.map(_.insertadas.toLong).sum}%10d | " +
+        f"${tablas.map(_.enBase).sum}%10d | ${tablas.map(_.segundos).sum}%6.1f s |",
+      if malas.isEmpty then s"Las ${tablas.size} tablas cuadran: filas del CSV = insertadas = filas en la base"
+      else s"No cuadran: ${malas.mkString(", ")}"
+    ).foreach(println)
 
   // ---------- Avance 1: reglas sobre la colección de prueba ----------
 
